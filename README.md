@@ -1,9 +1,12 @@
-# FOC840 · 24 V 有感 FOC 驱动板
+# FOC840 · 用 AI + EDA 从零设计 24 V 有感 FOC 驱动板
 
-面向 840 型三相永磁同步电机的四层驱动板。N32H473CEU7 产生三组互补 PWM，FD6288T 驱动三相半桥，三颗 CC6920SO-20A 分别测量 U、V、W 相电流。位置反馈接口接入 5 V Hall U/V/W 和单端增量编码器 A/B/Z。
+项目作者给定 840 型电机参数、四个指定料号和 Hall／编码器接口针序。**Codex** 据此完成电路计算、其余器件选型和逐脚连接表，再通过 PowerShell 调用**嘉立创 EDA 专业版**的后台 CLI/API，从空工程绘制 21 页原理图，并完成四层 PCB 的布局布线。
+
+归档后，在新的 EDA 会话中重开工程，将原生网表中的 711 个物理引脚逐一与设计表核对。PCB 原生设计规则检查（DRC）报告 0 项，飞线为 0 条。温升、采样噪声及带机性能待样机验证。[工程核验记录](verification/README.md)
 
 | 想做什么 | 从这里开始 |
 |---|---|
+| 核对 AI 的一个设计决定 | 以 U 相电流为例，先看 +15 A 如何换算为约 2.40 V 的采样电压，再查 `IU_ADC` 接到 U700 的哪个引脚。[采样电路计算](docs/design/calculations.md) · [MCU 引脚表](docs/design/mcu-pins.md) · [逐脚连接表](verification/frozen-pins.json) |
 | 打开这块板，查看或修改设计 | [下载可编辑工程 ZIP](releases/v0.1.0/FOC840-EDA-v0.1.0.zip)，完整解压，在嘉立创 EDA 专业版打开 `FOC840/FOC840.eprj3`。已克隆仓库的读者可直接使用[原生工程](hardware/FOC840/)。 |
 | 在新 PC 上从空工程独立设计 | [下载复现输入包](releases/v0.1.0/FOC840-reproduction-input-v0.1.0.zip)，解压到本仓库之外的空目录。在该目录新建会话，粘贴[复现 README](reproduce/README.md) 中的“首条任务消息”。输入包含需求、设计规范、后台 CLI 工具与验收方法。 |
 | 在线审图 | 阅读 [21 页原理图 PDF](docs/schematic/FOC840.pdf)、[图页与跨页信号索引](docs/schematic/README.md)，或查看 [PCB 工程布局与 3D 装配预览](docs/pcb/README.md)。 |
@@ -21,6 +24,8 @@
 [![P2 原理图，显示六路 PWM 输入、三相栅极驱动与自举支路](docs/schematic/P2.png)](docs/schematic/P2.png)
 
 ## 板级设计与 PCB
+
+N32H473CEU7 产生三组互补 PWM，FD6288T 驱动三相半桥，三颗 CC6920SO-20A 分别测量 U、V、W 相电流。位置反馈接口接入 5 V Hall U/V/W 和单端增量编码器 A/B/Z。
 
 | 项目 | 本版设计依据 |
 |---|---|
@@ -49,7 +54,7 @@ flowchart LR
 
 ## 验证状态
 
-**v0.1.0 为设计验证版。** 终审从归档工程独立重开 21 页原理图，按 233 个器件的 711 个物理脚比对了 111 个网络与 25 个 NC。原生原理图 DRC 报告为 0 项。实体连通复核沿引脚、导线和符号接点进行。温升、实际采样噪声、故障关断时序与带机性能仍待样机实测。
+**v0.1.0 为设计验证版。** 原理图核验覆盖 233 个器件、111 个命名网络和 25 个明确标记为 NC 的引脚，原生原理图 DRC 报告为 0 项。另按符号脚端、实体导线和分支接点重建连接，确认 R100 的 1 脚接 `SENSE_PGND`、2 脚接 `GND`。保护电路的实际关断时序仍待样机测量。
 
 [验证方法与证据](verification/README.md) · [版本说明与 SHA-256](releases/v0.1.0/README.md) · [资料来源与许可状态](RIGHTS.md)
 

@@ -1,0 +1,252 @@
+{
+  "name": "FOC840",
+  "owner_uuid": "d9f5ea1570d440c9a5ca6e76d57b0d3f",
+  "creator_uuid": "d9f5ea1570d440c9a5ca6e76d57b0d3f",
+  "modifier_uuid": "d9f5ea1570d440c9a5ca6e76d57b0d3f",
+  "created_at": "2026-12-07 18:09:58",
+  "updated_at": "2026-12-07 18:09:58",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "adfe0aad2e9e2d59",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "146ba6af7374afaa": {
+        "uuid": "146ba6af7374afaa",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "685f227e9b811d25": {
+        "uuid": "685f227e9b811d25",
+        "name": "Schematic1",
+        "board": "146ba6af7374afaa",
+        "source": "",
+        "version": "1796650245538",
+        "updateTime": 1796650245538
+      }
+    },
+    "sheets": {
+      "f99f378004bf10c9": {
+        "uuid": "f99f378004bf10c9",
+        "title": "P1",
+        "schematic_uuid": "685f227e9b811d25",
+        "zIndex": 2,
+        "source": "",
+        "version": "1796640244299",
+        "updateTime": 1796640244299
+      },
+      "d7cd1b298652f10a": {
+        "uuid": "d7cd1b298652f10a",
+        "title": "P10",
+        "schematic_uuid": "685f227e9b811d25",
+        "zIndex": 2.047619,
+        "source": "",
+        "version": "1796650233753",
+        "updateTime": 1796650233753
+      },
+      "7e4abae5f67af76b": {
+        "uuid": "7e4abae5f67af76b",
+        "title": "P11",
+        "schematic_uuid": "685f227e9b811d25",
+        "zIndex": 2.095238,
+        "source": "",
+        "version": "1796650234371",
+        "updateTime": 1796650234371
+      },
+      "4448797dd1c746c8": {
+        "uuid": "4448797dd1c746c8",
+        "title": "P12",
+        "schematic_uuid": "685f227e9b811d25",
+        "zIndex": 2.1428570000000002,
+        "source": "",
+        "version": "1796650234992",
+        "updateTime": 1796650234992
+      },
+      "3f1d735945e53c92": {
+        "uuid": "3f1d735945e53c92",
+        "title": "P13",
+        "schematic_uuid": "685f227e9b811d25",
+        "zIndex": 2.190476,
+        "source": "",
+        "version": "1796650235614",
+        "updateTime": 1796650235614
+      },
+      "2702069861da10e4": {
+        "uuid": "2702069861da10e4",
+        "title": "P14",
+        "schematic_uuid": "685f227e9b811d25",
+        "zIndex": 2.238095,
+        "source": "",
+        "version": "1796650236235",
+        "updateTime": 1796650236235
+      },
+      "e1d63b6b23c1dc06": {
+        "uuid": "e1d63b6b23c1dc06",
+        "title": "P15",
+        "schematic_uuid": "685f227e9b811d25",
+        "zIndex": 2.285714,
+        "source": "",
+        "version": "1796650236856",
+        "updateTime": 1796650236856
+      },
+      "6cc968ca588f7874": {
+        "uuid": "6cc968ca588f7874",
+        "title": "P16",
+        "schematic_uuid": "685f227e9b811d25",
+        "zIndex": 2.333333,
+        "source": "",
+        "version": "1796650237480",
+        "updateTime": 1796650237480
+      },
+      "091fa0040f7b6dd4": {
+        "uuid": "091fa0040f7b6dd4",
+        "title": "P17",
+        "schematic_uuid": "685f227e9b811d25",
+        "zIndex": 2.380952,
+        "source": "",
+        "version": "1796650238104",
+        "updateTime": 1796650238104
+      },
+      "0ababab0a35a7c12": {
+        "uuid": "0ababab0a35a7c12",
+        "title": "P18",
+        "schematic_uuid": "685f227e9b811d25",
+        "zIndex": 2.428571,
+        "source": "",
+        "version": "1796650238726",
+        "updateTime": 1796650238726
+      },
+      "cc50ac33394d1b58": {
+        "uuid": "cc50ac33394d1b58",
+        "title": "P19",
+        "schematic_uuid": "685f227e9b811d25",
+        "zIndex": 2.47619,
+        "source": "",
+        "version": "1796650239349",
+        "updateTime": 1796650239349
+      },
+      "d03c62951658af1c": {
+        "uuid": "d03c62951658af1c",
+        "title": "P2",
+        "schematic_uuid": "685f227e9b811d25",
+        "zIndex": 2.523809,
+        "source": "",
+        "version": "1796650239972",
+        "updateTime": 1796650239972
+      },
+      "cf6cd0edbd53f94d": {
+        "uuid": "cf6cd0edbd53f94d",
+        "title": "P20",
+        "schematic_uuid": "685f227e9b811d25",
+        "zIndex": 2.571428,
+        "source": "",
+        "version": "1796650240594",
+        "updateTime": 1796650240594
+      },
+      "284529b637727caf": {
+        "uuid": "284529b637727caf",
+        "title": "P21",
+        "schematic_uuid": "685f227e9b811d25",
+        "zIndex": 2.619047,
+        "source": "",
+        "version": "1796650241215",
+        "updateTime": 1796650241215
+      },
+      "79bcca4febf0ea3e": {
+        "uuid": "79bcca4febf0ea3e",
+        "title": "P3",
+        "schematic_uuid": "685f227e9b811d25",
+        "zIndex": 2.666666,
+        "source": "",
+        "version": "1796650241827",
+        "updateTime": 1796650241827
+      },
+      "7bab5456e823b0e0": {
+        "uuid": "7bab5456e823b0e0",
+        "title": "P4",
+        "schematic_uuid": "685f227e9b811d25",
+        "zIndex": 2.7142850000000003,
+        "source": "",
+        "version": "1796650242437",
+        "updateTime": 1796650242437
+      },
+      "f90543245bf54994": {
+        "uuid": "f90543245bf54994",
+        "title": "P5",
+        "schematic_uuid": "685f227e9b811d25",
+        "zIndex": 2.761904,
+        "source": "",
+        "version": "1796650243049",
+        "updateTime": 1796650243049
+      },
+      "ebe81cfa21970d62": {
+        "uuid": "ebe81cfa21970d62",
+        "title": "P6",
+        "schematic_uuid": "685f227e9b811d25",
+        "zIndex": 2.809523,
+        "source": "",
+        "version": "1796650243660",
+        "updateTime": 1796650243660
+      },
+      "a7f8fbdf56cb8fe6": {
+        "uuid": "a7f8fbdf56cb8fe6",
+        "title": "P7",
+        "schematic_uuid": "685f227e9b811d25",
+        "zIndex": 2.857142,
+        "source": "",
+        "version": "1796650244272",
+        "updateTime": 1796650244272
+      },
+      "0036fb0f6dab72c3": {
+        "uuid": "0036fb0f6dab72c3",
+        "title": "P8",
+        "schematic_uuid": "685f227e9b811d25",
+        "zIndex": 2.904761,
+        "source": "",
+        "version": "1796650244889",
+        "updateTime": 1796650244889
+      },
+      "c6e745614db41098": {
+        "uuid": "c6e745614db41098",
+        "title": "P9",
+        "schematic_uuid": "685f227e9b811d25",
+        "zIndex": 2.95238,
+        "source": "",
+        "version": "1796650245538",
+        "updateTime": 1796650245538
+      }
+    },
+    "pcbs": {
+      "a838c14df21e41d0": {
+        "uuid": "a838c14df21e41d0",
+        "title": "PCB1",
+        "board": "146ba6af7374afaa",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796643392953",
+        "updateTime": 1796643392953
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "d9f5ea1570d440c9a5ca6e76d57b0d3f"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "adfe0aad2e9e2d59",
+    "settings": {}
+  }
+}

@@ -1,0 +1,15 @@
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.zip binary
+*.png binary
+*.pdf binary
+# These trees must match the released ZIPs byte for byte on every platform.
+hardware/** -text
+reproduce/** -text

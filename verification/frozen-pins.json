@@ -1,0 +1,5000 @@
+{
+  "pins": [
+    {
+      "ref": "J100",
+      "pin": "1",
+      "net": "VIN_RAW",
+      "code": "C474881",
+      "unit": "KF301-5.0-2P.1"
+    },
+    {
+      "ref": "J100",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C474881",
+      "unit": "KF301-5.0-2P.1"
+    },
+    {
+      "ref": "F100",
+      "pin": "1",
+      "net": "VIN_RAW",
+      "code": "C178980",
+      "unit": "0451020.MRL.1"
+    },
+    {
+      "ref": "F100",
+      "pin": "2",
+      "net": "VBUS",
+      "code": "C178980",
+      "unit": "0451020.MRL.1"
+    },
+    {
+      "ref": "D100",
+      "pin": "1",
+      "net": "VBUS",
+      "code": "C406701",
+      "unit": "SMCJ30A_C406701.1"
+    },
+    {
+      "ref": "D100",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C406701",
+      "unit": "SMCJ30A_C406701.1"
+    },
+    {
+      "ref": "R100",
+      "pin": "2",
+      "net": "GND",
+      "code": "C17888",
+      "unit": "1206W4F0000T5E.1"
+    },
+    {
+      "ref": "R100",
+      "pin": "1",
+      "net": "SENSE_PGND",
+      "code": "C17888",
+      "unit": "1206W4F0000T5E.1"
+    },
+    {
+      "ref": "C100",
+      "pin": "1",
+      "net": "VBUS",
+      "code": "C128515",
+      "unit": "EEHZC1J560P.1"
+    },
+    {
+      "ref": "C100",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C128515",
+      "unit": "EEHZC1J560P.1"
+    },
+    {
+      "ref": "C101",
+      "pin": "1",
+      "net": "VBUS",
+      "code": "C128515",
+      "unit": "EEHZC1J560P.1"
+    },
+    {
+      "ref": "C101",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C128515",
+      "unit": "EEHZC1J560P.1"
+    },
+    {
+      "ref": "C102",
+      "pin": "1",
+      "net": "VBUS",
+      "code": "C128515",
+      "unit": "EEHZC1J560P.1"
+    },
+    {
+      "ref": "C102",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C128515",
+      "unit": "EEHZC1J560P.1"
+    },
+    {
+      "ref": "C103",
+      "pin": "1",
+      "net": "VBUS",
+      "code": "C128515",
+      "unit": "EEHZC1J560P.1"
+    },
+    {
+      "ref": "C103",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C128515",
+      "unit": "EEHZC1J560P.1"
+    },
+    {
+      "ref": "C104",
+      "pin": "1",
+      "net": "VBUS",
+      "code": "C128515",
+      "unit": "EEHZC1J560P.1"
+    },
+    {
+      "ref": "C104",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C128515",
+      "unit": "EEHZC1J560P.1"
+    },
+    {
+      "ref": "C105",
+      "pin": "1",
+      "net": "VBUS",
+      "code": "C128515",
+      "unit": "EEHZC1J560P.1"
+    },
+    {
+      "ref": "C105",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C128515",
+      "unit": "EEHZC1J560P.1"
+    },
+    {
+      "ref": "C106",
+      "pin": "1",
+      "net": "VBUS",
+      "code": "C128515",
+      "unit": "EEHZC1J560P.1"
+    },
+    {
+      "ref": "C106",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C128515",
+      "unit": "EEHZC1J560P.1"
+    },
+    {
+      "ref": "C107",
+      "pin": "1",
+      "net": "VBUS",
+      "code": "C128515",
+      "unit": "EEHZC1J560P.1"
+    },
+    {
+      "ref": "C107",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C128515",
+      "unit": "EEHZC1J560P.1"
+    },
+    {
+      "ref": "U100",
+      "pin": "1",
+      "net": "UH_GATE_IN",
+      "code": "C97683",
+      "unit": "FD6288.1"
+    },
+    {
+      "ref": "U100",
+      "pin": "2",
+      "net": "VH_GATE_IN",
+      "code": "C97683",
+      "unit": "FD6288.1"
+    },
+    {
+      "ref": "U100",
+      "pin": "3",
+      "net": "WH_GATE_IN",
+      "code": "C97683",
+      "unit": "FD6288.1"
+    },
+    {
+      "ref": "U100",
+      "pin": "4",
+      "net": "UL_GATE_IN",
+      "code": "C97683",
+      "unit": "FD6288.1"
+    },
+    {
+      "ref": "U100",
+      "pin": "5",
+      "net": "VL_GATE_IN",
+      "code": "C97683",
+      "unit": "FD6288.1"
+    },
+    {
+      "ref": "U100",
+      "pin": "6",
+      "net": "WL_GATE_IN",
+      "code": "C97683",
+      "unit": "FD6288.1"
+    },
+    {
+      "ref": "U100",
+      "pin": "7",
+      "net": "VCC12",
+      "code": "C97683",
+      "unit": "FD6288.1"
+    },
+    {
+      "ref": "U100",
+      "pin": "8",
+      "net": "SENSE_PGND",
+      "code": "C97683",
+      "unit": "FD6288.1"
+    },
+    {
+      "ref": "U100",
+      "pin": "9",
+      "net": "DRV_W_L",
+      "code": "C97683",
+      "unit": "FD6288.1"
+    },
+    {
+      "ref": "U100",
+      "pin": "10",
+      "net": "DRV_V_L",
+      "code": "C97683",
+      "unit": "FD6288.1"
+    },
+    {
+      "ref": "U100",
+      "pin": "11",
+      "net": "DRV_U_L",
+      "code": "C97683",
+      "unit": "FD6288.1"
+    },
+    {
+      "ref": "U100",
+      "pin": "12",
+      "net": "SW_W",
+      "code": "C97683",
+      "unit": "FD6288.1"
+    },
+    {
+      "ref": "U100",
+      "pin": "13",
+      "net": "DRV_W_H",
+      "code": "C97683",
+      "unit": "FD6288.1"
+    },
+    {
+      "ref": "U100",
+      "pin": "14",
+      "net": "BOOT_W",
+      "code": "C97683",
+      "unit": "FD6288.1"
+    },
+    {
+      "ref": "U100",
+      "pin": "15",
+      "net": "SW_V",
+      "code": "C97683",
+      "unit": "FD6288.1"
+    },
+    {
+      "ref": "U100",
+      "pin": "16",
+      "net": "DRV_V_H",
+      "code": "C97683",
+      "unit": "FD6288.1"
+    },
+    {
+      "ref": "U100",
+      "pin": "17",
+      "net": "BOOT_V",
+      "code": "C97683",
+      "unit": "FD6288.1"
+    },
+    {
+      "ref": "U100",
+      "pin": "18",
+      "net": "SW_U",
+      "code": "C97683",
+      "unit": "FD6288.1"
+    },
+    {
+      "ref": "U100",
+      "pin": "19",
+      "net": "DRV_U_H",
+      "code": "C97683",
+      "unit": "FD6288.1"
+    },
+    {
+      "ref": "U100",
+      "pin": "20",
+      "net": "BOOT_U",
+      "code": "C97683",
+      "unit": "FD6288.1"
+    },
+    {
+      "ref": "R101",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R101",
+      "pin": "1",
+      "net": "UH_GATE_IN",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R102",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R102",
+      "pin": "1",
+      "net": "VH_GATE_IN",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R103",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R103",
+      "pin": "1",
+      "net": "WH_GATE_IN",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R104",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R104",
+      "pin": "1",
+      "net": "UL_GATE_IN",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R105",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R105",
+      "pin": "1",
+      "net": "VL_GATE_IN",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R106",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R106",
+      "pin": "1",
+      "net": "WL_GATE_IN",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "C110",
+      "pin": "1",
+      "net": "VCC12",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C110",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C111",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C15850",
+      "unit": "CL21A106KAYNNNE.1"
+    },
+    {
+      "ref": "C111",
+      "pin": "1",
+      "net": "VCC12",
+      "code": "C15850",
+      "unit": "CL21A106KAYNNNE.1"
+    },
+    {
+      "ref": "R110",
+      "pin": "2",
+      "net": "BOOT_CHG_U",
+      "code": "C23164",
+      "unit": "0603WAF470KT5E.1"
+    },
+    {
+      "ref": "R110",
+      "pin": "1",
+      "net": "VCC12",
+      "code": "C23164",
+      "unit": "0603WAF470KT5E.1"
+    },
+    {
+      "ref": "D110",
+      "pin": "2",
+      "net": "BOOT_CHG_U",
+      "code": "C2482",
+      "unit": "SS110.1"
+    },
+    {
+      "ref": "D110",
+      "pin": "1",
+      "net": "BOOT_U",
+      "code": "C2482",
+      "unit": "SS110.1"
+    },
+    {
+      "ref": "C112",
+      "pin": "1",
+      "net": "BOOT_U",
+      "code": "C19110",
+      "unit": "CL21B225KAFNNNE.1"
+    },
+    {
+      "ref": "C112",
+      "pin": "2",
+      "net": "SW_U",
+      "code": "C19110",
+      "unit": "CL21B225KAFNNNE.1"
+    },
+    {
+      "ref": "R111",
+      "pin": "2",
+      "net": "BOOT_CHG_V",
+      "code": "C23164",
+      "unit": "0603WAF470KT5E.1"
+    },
+    {
+      "ref": "R111",
+      "pin": "1",
+      "net": "VCC12",
+      "code": "C23164",
+      "unit": "0603WAF470KT5E.1"
+    },
+    {
+      "ref": "D111",
+      "pin": "2",
+      "net": "BOOT_CHG_V",
+      "code": "C2482",
+      "unit": "SS110.1"
+    },
+    {
+      "ref": "D111",
+      "pin": "1",
+      "net": "BOOT_V",
+      "code": "C2482",
+      "unit": "SS110.1"
+    },
+    {
+      "ref": "C113",
+      "pin": "1",
+      "net": "BOOT_V",
+      "code": "C19110",
+      "unit": "CL21B225KAFNNNE.1"
+    },
+    {
+      "ref": "C113",
+      "pin": "2",
+      "net": "SW_V",
+      "code": "C19110",
+      "unit": "CL21B225KAFNNNE.1"
+    },
+    {
+      "ref": "R112",
+      "pin": "2",
+      "net": "BOOT_CHG_W",
+      "code": "C23164",
+      "unit": "0603WAF470KT5E.1"
+    },
+    {
+      "ref": "R112",
+      "pin": "1",
+      "net": "VCC12",
+      "code": "C23164",
+      "unit": "0603WAF470KT5E.1"
+    },
+    {
+      "ref": "D112",
+      "pin": "2",
+      "net": "BOOT_CHG_W",
+      "code": "C2482",
+      "unit": "SS110.1"
+    },
+    {
+      "ref": "D112",
+      "pin": "1",
+      "net": "BOOT_W",
+      "code": "C2482",
+      "unit": "SS110.1"
+    },
+    {
+      "ref": "C114",
+      "pin": "1",
+      "net": "BOOT_W",
+      "code": "C19110",
+      "unit": "CL21B225KAFNNNE.1"
+    },
+    {
+      "ref": "C114",
+      "pin": "2",
+      "net": "SW_W",
+      "code": "C19110",
+      "unit": "CL21B225KAFNNNE.1"
+    },
+    {
+      "ref": "R120",
+      "pin": "2",
+      "net": "GATE_UH",
+      "code": "C23164",
+      "unit": "0603WAF470KT5E.1"
+    },
+    {
+      "ref": "R120",
+      "pin": "1",
+      "net": "DRV_U_H",
+      "code": "C23164",
+      "unit": "0603WAF470KT5E.1"
+    },
+    {
+      "ref": "R121",
+      "pin": "2",
+      "net": "SW_U",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R121",
+      "pin": "1",
+      "net": "GATE_UH",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R122",
+      "pin": "2",
+      "net": "GATE_UL",
+      "code": "C23164",
+      "unit": "0603WAF470KT5E.1"
+    },
+    {
+      "ref": "R122",
+      "pin": "1",
+      "net": "DRV_U_L",
+      "code": "C23164",
+      "unit": "0603WAF470KT5E.1"
+    },
+    {
+      "ref": "R123",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R123",
+      "pin": "1",
+      "net": "GATE_UL",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "Q101",
+      "pin": "1",
+      "net": "SW_U",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q101",
+      "pin": "2",
+      "net": "SW_U",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q101",
+      "pin": "3",
+      "net": "SW_U",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q101",
+      "pin": "4",
+      "net": "GATE_UH",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q101",
+      "pin": "5",
+      "net": "VBUS",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q101",
+      "pin": "6",
+      "net": "VBUS",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q101",
+      "pin": "7",
+      "net": "VBUS",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q101",
+      "pin": "8",
+      "net": "VBUS",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q102",
+      "pin": "1",
+      "net": "SENSE_PGND",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q102",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q102",
+      "pin": "3",
+      "net": "SENSE_PGND",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q102",
+      "pin": "4",
+      "net": "GATE_UL",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q102",
+      "pin": "5",
+      "net": "SW_U",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q102",
+      "pin": "6",
+      "net": "SW_U",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q102",
+      "pin": "7",
+      "net": "SW_U",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q102",
+      "pin": "8",
+      "net": "SW_U",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "C120",
+      "pin": "1",
+      "net": "VBUS",
+      "code": "C86054",
+      "unit": "GRM32ER72A225KA35L.1"
+    },
+    {
+      "ref": "C120",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C86054",
+      "unit": "GRM32ER72A225KA35L.1"
+    },
+    {
+      "ref": "C121",
+      "pin": "1",
+      "net": "VBUS",
+      "code": "C86054",
+      "unit": "GRM32ER72A225KA35L.1"
+    },
+    {
+      "ref": "C121",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C86054",
+      "unit": "GRM32ER72A225KA35L.1"
+    },
+    {
+      "ref": "C122",
+      "pin": "1",
+      "net": "VCC5",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C122",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "U111",
+      "pin": "1",
+      "net": "SW_U",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "U111",
+      "pin": "2",
+      "net": "SW_U",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "U111",
+      "pin": "3",
+      "net": "MOT_U",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "U111",
+      "pin": "4",
+      "net": "MOT_U",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "U111",
+      "pin": "5",
+      "net": "GND",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "U111",
+      "pin": "6",
+      "net": "NC",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "U111",
+      "pin": "7",
+      "net": "IU_RAW",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "U111",
+      "pin": "8",
+      "net": "VCC5",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "R124",
+      "pin": "2",
+      "net": "GATE_VH",
+      "code": "C23164",
+      "unit": "0603WAF470KT5E.1"
+    },
+    {
+      "ref": "R124",
+      "pin": "1",
+      "net": "DRV_V_H",
+      "code": "C23164",
+      "unit": "0603WAF470KT5E.1"
+    },
+    {
+      "ref": "R125",
+      "pin": "2",
+      "net": "SW_V",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R125",
+      "pin": "1",
+      "net": "GATE_VH",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R126",
+      "pin": "2",
+      "net": "GATE_VL",
+      "code": "C23164",
+      "unit": "0603WAF470KT5E.1"
+    },
+    {
+      "ref": "R126",
+      "pin": "1",
+      "net": "DRV_V_L",
+      "code": "C23164",
+      "unit": "0603WAF470KT5E.1"
+    },
+    {
+      "ref": "R127",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R127",
+      "pin": "1",
+      "net": "GATE_VL",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "Q103",
+      "pin": "1",
+      "net": "SW_V",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q103",
+      "pin": "2",
+      "net": "SW_V",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q103",
+      "pin": "3",
+      "net": "SW_V",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q103",
+      "pin": "4",
+      "net": "GATE_VH",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q103",
+      "pin": "5",
+      "net": "VBUS",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q103",
+      "pin": "6",
+      "net": "VBUS",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q103",
+      "pin": "7",
+      "net": "VBUS",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q103",
+      "pin": "8",
+      "net": "VBUS",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q104",
+      "pin": "1",
+      "net": "SENSE_PGND",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q104",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q104",
+      "pin": "3",
+      "net": "SENSE_PGND",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q104",
+      "pin": "4",
+      "net": "GATE_VL",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q104",
+      "pin": "5",
+      "net": "SW_V",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q104",
+      "pin": "6",
+      "net": "SW_V",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q104",
+      "pin": "7",
+      "net": "SW_V",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q104",
+      "pin": "8",
+      "net": "SW_V",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "C123",
+      "pin": "1",
+      "net": "VBUS",
+      "code": "C86054",
+      "unit": "GRM32ER72A225KA35L.1"
+    },
+    {
+      "ref": "C123",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C86054",
+      "unit": "GRM32ER72A225KA35L.1"
+    },
+    {
+      "ref": "C124",
+      "pin": "1",
+      "net": "VBUS",
+      "code": "C86054",
+      "unit": "GRM32ER72A225KA35L.1"
+    },
+    {
+      "ref": "C124",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C86054",
+      "unit": "GRM32ER72A225KA35L.1"
+    },
+    {
+      "ref": "C125",
+      "pin": "1",
+      "net": "VCC5",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C125",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "U112",
+      "pin": "1",
+      "net": "SW_V",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "U112",
+      "pin": "2",
+      "net": "SW_V",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "U112",
+      "pin": "3",
+      "net": "MOT_V",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "U112",
+      "pin": "4",
+      "net": "MOT_V",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "U112",
+      "pin": "5",
+      "net": "GND",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "U112",
+      "pin": "6",
+      "net": "NC",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "U112",
+      "pin": "7",
+      "net": "IV_RAW",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "U112",
+      "pin": "8",
+      "net": "VCC5",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "R128",
+      "pin": "2",
+      "net": "GATE_WH",
+      "code": "C23164",
+      "unit": "0603WAF470KT5E.1"
+    },
+    {
+      "ref": "R128",
+      "pin": "1",
+      "net": "DRV_W_H",
+      "code": "C23164",
+      "unit": "0603WAF470KT5E.1"
+    },
+    {
+      "ref": "R129",
+      "pin": "2",
+      "net": "SW_W",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R129",
+      "pin": "1",
+      "net": "GATE_WH",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R130",
+      "pin": "2",
+      "net": "GATE_WL",
+      "code": "C23164",
+      "unit": "0603WAF470KT5E.1"
+    },
+    {
+      "ref": "R130",
+      "pin": "1",
+      "net": "DRV_W_L",
+      "code": "C23164",
+      "unit": "0603WAF470KT5E.1"
+    },
+    {
+      "ref": "R131",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R131",
+      "pin": "1",
+      "net": "GATE_WL",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "Q105",
+      "pin": "1",
+      "net": "SW_W",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q105",
+      "pin": "2",
+      "net": "SW_W",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q105",
+      "pin": "3",
+      "net": "SW_W",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q105",
+      "pin": "4",
+      "net": "GATE_WH",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q105",
+      "pin": "5",
+      "net": "VBUS",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q105",
+      "pin": "6",
+      "net": "VBUS",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q105",
+      "pin": "7",
+      "net": "VBUS",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q105",
+      "pin": "8",
+      "net": "VBUS",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q106",
+      "pin": "1",
+      "net": "SENSE_PGND",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q106",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q106",
+      "pin": "3",
+      "net": "SENSE_PGND",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q106",
+      "pin": "4",
+      "net": "GATE_WL",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q106",
+      "pin": "5",
+      "net": "SW_W",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q106",
+      "pin": "6",
+      "net": "SW_W",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q106",
+      "pin": "7",
+      "net": "SW_W",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q106",
+      "pin": "8",
+      "net": "SW_W",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "C126",
+      "pin": "1",
+      "net": "VBUS",
+      "code": "C86054",
+      "unit": "GRM32ER72A225KA35L.1"
+    },
+    {
+      "ref": "C126",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C86054",
+      "unit": "GRM32ER72A225KA35L.1"
+    },
+    {
+      "ref": "C127",
+      "pin": "1",
+      "net": "VBUS",
+      "code": "C86054",
+      "unit": "GRM32ER72A225KA35L.1"
+    },
+    {
+      "ref": "C127",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C86054",
+      "unit": "GRM32ER72A225KA35L.1"
+    },
+    {
+      "ref": "C128",
+      "pin": "1",
+      "net": "VCC5",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C128",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "U113",
+      "pin": "1",
+      "net": "SW_W",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "U113",
+      "pin": "2",
+      "net": "SW_W",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "U113",
+      "pin": "3",
+      "net": "MOT_W",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "U113",
+      "pin": "4",
+      "net": "MOT_W",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "U113",
+      "pin": "5",
+      "net": "GND",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "U113",
+      "pin": "6",
+      "net": "NC",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "U113",
+      "pin": "7",
+      "net": "IW_RAW",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "U113",
+      "pin": "8",
+      "net": "VCC5",
+      "code": "C2760489",
+      "unit": "CC6920SO-20A.1"
+    },
+    {
+      "ref": "J101",
+      "pin": "1",
+      "net": "MOT_U",
+      "code": "C474882",
+      "unit": "KF301-5.0-3P.1"
+    },
+    {
+      "ref": "J101",
+      "pin": "2",
+      "net": "MOT_V",
+      "code": "C474882",
+      "unit": "KF301-5.0-3P.1"
+    },
+    {
+      "ref": "J101",
+      "pin": "3",
+      "net": "MOT_W",
+      "code": "C474882",
+      "unit": "KF301-5.0-3P.1"
+    },
+    {
+      "ref": "J102",
+      "pin": "1",
+      "net": "VBUS",
+      "code": "C474881",
+      "unit": "KF301-5.0-2P.1"
+    },
+    {
+      "ref": "J102",
+      "pin": "2",
+      "net": "BR_DRAIN",
+      "code": "C474881",
+      "unit": "KF301-5.0-2P.1"
+    },
+    {
+      "ref": "Q107",
+      "pin": "1",
+      "net": "SENSE_PGND",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q107",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q107",
+      "pin": "3",
+      "net": "SENSE_PGND",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q107",
+      "pin": "4",
+      "net": "BR_GATE",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q107",
+      "pin": "5",
+      "net": "BR_DRAIN",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q107",
+      "pin": "6",
+      "net": "BR_DRAIN",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q107",
+      "pin": "7",
+      "net": "BR_DRAIN",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "Q107",
+      "pin": "8",
+      "net": "BR_DRAIN",
+      "code": "C2864118",
+      "unit": "CSD19502Q5B.1"
+    },
+    {
+      "ref": "U120",
+      "pin": "1",
+      "net": "VCC12",
+      "code": "C99395",
+      "unit": "UCC27517DBVR.1"
+    },
+    {
+      "ref": "U120",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C99395",
+      "unit": "UCC27517DBVR.1"
+    },
+    {
+      "ref": "U120",
+      "pin": "3",
+      "net": "BRAKE_ON",
+      "code": "C99395",
+      "unit": "UCC27517DBVR.1"
+    },
+    {
+      "ref": "U120",
+      "pin": "4",
+      "net": "SENSE_PGND",
+      "code": "C99395",
+      "unit": "UCC27517DBVR.1"
+    },
+    {
+      "ref": "U120",
+      "pin": "5",
+      "net": "BR_DRIVE",
+      "code": "C99395",
+      "unit": "UCC27517DBVR.1"
+    },
+    {
+      "ref": "R136",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R136",
+      "pin": "1",
+      "net": "BRAKE_ON",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R137",
+      "pin": "2",
+      "net": "BR_GATE",
+      "code": "C23164",
+      "unit": "0603WAF470KT5E.1"
+    },
+    {
+      "ref": "R137",
+      "pin": "1",
+      "net": "BR_DRIVE",
+      "code": "C23164",
+      "unit": "0603WAF470KT5E.1"
+    },
+    {
+      "ref": "R138",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R138",
+      "pin": "1",
+      "net": "BR_GATE",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "D118",
+      "pin": "1",
+      "net": "BR_DRAIN",
+      "code": "C35722",
+      "unit": "SS36-E3/57T.1"
+    },
+    {
+      "ref": "D118",
+      "pin": "2",
+      "net": "VBUS",
+      "code": "C35722",
+      "unit": "SS36-E3/57T.1"
+    },
+    {
+      "ref": "C131",
+      "pin": "1",
+      "net": "VCC12",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C131",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C132",
+      "pin": "1",
+      "net": "VCC12",
+      "code": "C19110",
+      "unit": "CL21B225KAFNNNE.1"
+    },
+    {
+      "ref": "C132",
+      "pin": "2",
+      "net": "SENSE_PGND",
+      "code": "C19110",
+      "unit": "CL21B225KAFNNNE.1"
+    },
+    {
+      "ref": "U131",
+      "pin": "1",
+      "net": "PWR_BOOT1",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U131",
+      "pin": "2",
+      "net": "VBUS",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U131",
+      "pin": "3",
+      "net": "VBUS",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U131",
+      "pin": "4",
+      "net": "PWR_RT1",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U131",
+      "pin": "5",
+      "net": "PWR_FB1",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U131",
+      "pin": "6",
+      "net": "NC",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U131",
+      "pin": "7",
+      "net": "GND",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U131",
+      "pin": "8",
+      "net": "PWR_SW1",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U131",
+      "pin": "9",
+      "net": "GND",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "L131",
+      "pin": "2",
+      "net": "VCC12",
+      "code": "C7369670",
+      "unit": "SRP1265A-330M.1"
+    },
+    {
+      "ref": "L131",
+      "pin": "1",
+      "net": "PWR_SW1",
+      "code": "C7369670",
+      "unit": "SRP1265A-330M.1"
+    },
+    {
+      "ref": "D131",
+      "pin": "1",
+      "net": "GND",
+      "code": "C35722",
+      "unit": "SS36-E3/57T.1"
+    },
+    {
+      "ref": "D131",
+      "pin": "2",
+      "net": "PWR_SW1",
+      "code": "C35722",
+      "unit": "SS36-E3/57T.1"
+    },
+    {
+      "ref": "C140",
+      "pin": "1",
+      "net": "PWR_BOOT1",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C140",
+      "pin": "2",
+      "net": "PWR_SW1",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "R140",
+      "pin": "2",
+      "net": "GND",
+      "code": "C23184",
+      "unit": "0603WAF4992T5E.1"
+    },
+    {
+      "ref": "R140",
+      "pin": "1",
+      "net": "PWR_RT1",
+      "code": "C23184",
+      "unit": "0603WAF4992T5E.1"
+    },
+    {
+      "ref": "R141",
+      "pin": "2",
+      "net": "PWR_FB1",
+      "code": "C22807",
+      "unit": "0603WAF1503T5E.1"
+    },
+    {
+      "ref": "R141",
+      "pin": "1",
+      "net": "VCC12",
+      "code": "C22807",
+      "unit": "0603WAF1503T5E.1"
+    },
+    {
+      "ref": "R142",
+      "pin": "2",
+      "net": "GND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R142",
+      "pin": "1",
+      "net": "PWR_FB1",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "C141",
+      "pin": "1",
+      "net": "VCC12",
+      "code": "C309062",
+      "unit": "CL32B226KAJNNNE.1"
+    },
+    {
+      "ref": "C141",
+      "pin": "2",
+      "net": "GND",
+      "code": "C309062",
+      "unit": "CL32B226KAJNNNE.1"
+    },
+    {
+      "ref": "C142",
+      "pin": "1",
+      "net": "VCC12",
+      "code": "C309062",
+      "unit": "CL32B226KAJNNNE.1"
+    },
+    {
+      "ref": "C142",
+      "pin": "2",
+      "net": "GND",
+      "code": "C309062",
+      "unit": "CL32B226KAJNNNE.1"
+    },
+    {
+      "ref": "C143",
+      "pin": "1",
+      "net": "VBUS",
+      "code": "C86054",
+      "unit": "GRM32ER72A225KA35L.1"
+    },
+    {
+      "ref": "C143",
+      "pin": "2",
+      "net": "GND",
+      "code": "C86054",
+      "unit": "GRM32ER72A225KA35L.1"
+    },
+    {
+      "ref": "C144",
+      "pin": "1",
+      "net": "VBUS",
+      "code": "C86054",
+      "unit": "GRM32ER72A225KA35L.1"
+    },
+    {
+      "ref": "C144",
+      "pin": "2",
+      "net": "GND",
+      "code": "C86054",
+      "unit": "GRM32ER72A225KA35L.1"
+    },
+    {
+      "ref": "C145",
+      "pin": "1",
+      "net": "VBUS",
+      "code": "C86054",
+      "unit": "GRM32ER72A225KA35L.1"
+    },
+    {
+      "ref": "C145",
+      "pin": "2",
+      "net": "GND",
+      "code": "C86054",
+      "unit": "GRM32ER72A225KA35L.1"
+    },
+    {
+      "ref": "C146",
+      "pin": "1",
+      "net": "VBUS",
+      "code": "C86054",
+      "unit": "GRM32ER72A225KA35L.1"
+    },
+    {
+      "ref": "C146",
+      "pin": "2",
+      "net": "GND",
+      "code": "C86054",
+      "unit": "GRM32ER72A225KA35L.1"
+    },
+    {
+      "ref": "U132",
+      "pin": "1",
+      "net": "PWR_BOOT2",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U132",
+      "pin": "2",
+      "net": "VCC12",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U132",
+      "pin": "3",
+      "net": "VCC12",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U132",
+      "pin": "4",
+      "net": "PWR_RT2",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U132",
+      "pin": "5",
+      "net": "PWR_FB2",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U132",
+      "pin": "6",
+      "net": "NC",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U132",
+      "pin": "7",
+      "net": "GND",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U132",
+      "pin": "8",
+      "net": "PWR_SW2",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U132",
+      "pin": "9",
+      "net": "GND",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "L132",
+      "pin": "2",
+      "net": "VCC5",
+      "code": "C7369670",
+      "unit": "SRP1265A-330M.1"
+    },
+    {
+      "ref": "L132",
+      "pin": "1",
+      "net": "PWR_SW2",
+      "code": "C7369670",
+      "unit": "SRP1265A-330M.1"
+    },
+    {
+      "ref": "D132",
+      "pin": "1",
+      "net": "GND",
+      "code": "C35722",
+      "unit": "SS36-E3/57T.1"
+    },
+    {
+      "ref": "D132",
+      "pin": "2",
+      "net": "PWR_SW2",
+      "code": "C35722",
+      "unit": "SS36-E3/57T.1"
+    },
+    {
+      "ref": "C152",
+      "pin": "1",
+      "net": "PWR_BOOT2",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C152",
+      "pin": "2",
+      "net": "PWR_SW2",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "R152",
+      "pin": "2",
+      "net": "GND",
+      "code": "C23184",
+      "unit": "0603WAF4992T5E.1"
+    },
+    {
+      "ref": "R152",
+      "pin": "1",
+      "net": "PWR_RT2",
+      "code": "C23184",
+      "unit": "0603WAF4992T5E.1"
+    },
+    {
+      "ref": "R153",
+      "pin": "2",
+      "net": "PWR_FB2",
+      "code": "C23080",
+      "unit": "0603WAF5622T5E.1"
+    },
+    {
+      "ref": "R153",
+      "pin": "1",
+      "net": "VCC5",
+      "code": "C23080",
+      "unit": "0603WAF5622T5E.1"
+    },
+    {
+      "ref": "R154",
+      "pin": "2",
+      "net": "GND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R154",
+      "pin": "1",
+      "net": "PWR_FB2",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "C153",
+      "pin": "1",
+      "net": "VCC5",
+      "code": "C309062",
+      "unit": "CL32B226KAJNNNE.1"
+    },
+    {
+      "ref": "C153",
+      "pin": "2",
+      "net": "GND",
+      "code": "C309062",
+      "unit": "CL32B226KAJNNNE.1"
+    },
+    {
+      "ref": "C154",
+      "pin": "1",
+      "net": "VCC5",
+      "code": "C309062",
+      "unit": "CL32B226KAJNNNE.1"
+    },
+    {
+      "ref": "C154",
+      "pin": "2",
+      "net": "GND",
+      "code": "C309062",
+      "unit": "CL32B226KAJNNNE.1"
+    },
+    {
+      "ref": "C155",
+      "pin": "1",
+      "net": "VCC12",
+      "code": "C309062",
+      "unit": "CL32B226KAJNNNE.1"
+    },
+    {
+      "ref": "C155",
+      "pin": "2",
+      "net": "GND",
+      "code": "C309062",
+      "unit": "CL32B226KAJNNNE.1"
+    },
+    {
+      "ref": "R179",
+      "pin": "2",
+      "net": "POWER_LED_A",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R179",
+      "pin": "1",
+      "net": "VCC5",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "D139",
+      "pin": "2",
+      "net": "GND",
+      "code": "C34499",
+      "unit": "whiteLEDSMD.1"
+    },
+    {
+      "ref": "D139",
+      "pin": "1",
+      "net": "POWER_LED_A",
+      "code": "C34499",
+      "unit": "whiteLEDSMD.1"
+    },
+    {
+      "ref": "U133",
+      "pin": "1",
+      "net": "PWR_BOOT3",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U133",
+      "pin": "2",
+      "net": "VCC5",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U133",
+      "pin": "3",
+      "net": "VCC5",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U133",
+      "pin": "4",
+      "net": "PWR_RT3",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U133",
+      "pin": "5",
+      "net": "PWR_FB3",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U133",
+      "pin": "6",
+      "net": "NC",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U133",
+      "pin": "7",
+      "net": "GND",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U133",
+      "pin": "8",
+      "net": "PWR_SW3",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "U133",
+      "pin": "9",
+      "net": "GND",
+      "code": "C190006",
+      "unit": "LMR16020PDDAR.1"
+    },
+    {
+      "ref": "L133",
+      "pin": "2",
+      "net": "VCC3V3",
+      "code": "C7369670",
+      "unit": "SRP1265A-330M.1"
+    },
+    {
+      "ref": "L133",
+      "pin": "1",
+      "net": "PWR_SW3",
+      "code": "C7369670",
+      "unit": "SRP1265A-330M.1"
+    },
+    {
+      "ref": "D133",
+      "pin": "1",
+      "net": "GND",
+      "code": "C35722",
+      "unit": "SS36-E3/57T.1"
+    },
+    {
+      "ref": "D133",
+      "pin": "2",
+      "net": "PWR_SW3",
+      "code": "C35722",
+      "unit": "SS36-E3/57T.1"
+    },
+    {
+      "ref": "C164",
+      "pin": "1",
+      "net": "PWR_BOOT3",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C164",
+      "pin": "2",
+      "net": "PWR_SW3",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "R164",
+      "pin": "2",
+      "net": "GND",
+      "code": "C23184",
+      "unit": "0603WAF4992T5E.1"
+    },
+    {
+      "ref": "R164",
+      "pin": "1",
+      "net": "PWR_RT3",
+      "code": "C23184",
+      "unit": "0603WAF4992T5E.1"
+    },
+    {
+      "ref": "R165",
+      "pin": "2",
+      "net": "PWR_FB3",
+      "code": "C23008",
+      "unit": "0603WAF3402T5E.1"
+    },
+    {
+      "ref": "R165",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C23008",
+      "unit": "0603WAF3402T5E.1"
+    },
+    {
+      "ref": "R166",
+      "pin": "2",
+      "net": "GND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R166",
+      "pin": "1",
+      "net": "PWR_FB3",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "C165",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C309062",
+      "unit": "CL32B226KAJNNNE.1"
+    },
+    {
+      "ref": "C165",
+      "pin": "2",
+      "net": "GND",
+      "code": "C309062",
+      "unit": "CL32B226KAJNNNE.1"
+    },
+    {
+      "ref": "C166",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C309062",
+      "unit": "CL32B226KAJNNNE.1"
+    },
+    {
+      "ref": "C166",
+      "pin": "2",
+      "net": "GND",
+      "code": "C309062",
+      "unit": "CL32B226KAJNNNE.1"
+    },
+    {
+      "ref": "C167",
+      "pin": "1",
+      "net": "VCC5",
+      "code": "C309062",
+      "unit": "CL32B226KAJNNNE.1"
+    },
+    {
+      "ref": "C167",
+      "pin": "2",
+      "net": "GND",
+      "code": "C309062",
+      "unit": "CL32B226KAJNNNE.1"
+    },
+    {
+      "ref": "R400",
+      "pin": "2",
+      "net": "VBUS_ADC",
+      "code": "C122538",
+      "unit": "RT0603BRD07100KL.1"
+    },
+    {
+      "ref": "R400",
+      "pin": "1",
+      "net": "VBUS",
+      "code": "C122538",
+      "unit": "RT0603BRD07100KL.1"
+    },
+    {
+      "ref": "R401",
+      "pin": "2",
+      "net": "GND",
+      "code": "C95204",
+      "unit": "RT0603BRD0710KL.1"
+    },
+    {
+      "ref": "R401",
+      "pin": "1",
+      "net": "VBUS_ADC",
+      "code": "C95204",
+      "unit": "RT0603BRD0710KL.1"
+    },
+    {
+      "ref": "C400",
+      "pin": "1",
+      "net": "VBUS_ADC",
+      "code": "C105622",
+      "unit": "CC0603JRNPO9BN470.1"
+    },
+    {
+      "ref": "C400",
+      "pin": "2",
+      "net": "GND",
+      "code": "C105622",
+      "unit": "CC0603JRNPO9BN470.1"
+    },
+    {
+      "ref": "D400",
+      "pin": "1",
+      "net": "GND",
+      "code": "C83574",
+      "unit": "BAT54S-7-F.1"
+    },
+    {
+      "ref": "D400",
+      "pin": "3",
+      "net": "VBUS_ADC",
+      "code": "C83574",
+      "unit": "BAT54S-7-F.1"
+    },
+    {
+      "ref": "D400",
+      "pin": "2",
+      "net": "VCC3V3",
+      "code": "C83574",
+      "unit": "BAT54S-7-F.1"
+    },
+    {
+      "ref": "R402",
+      "pin": "2",
+      "net": "BUS_UV_REF",
+      "code": "C95204",
+      "unit": "RT0603BRD0710KL.1"
+    },
+    {
+      "ref": "R402",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C95204",
+      "unit": "RT0603BRD0710KL.1"
+    },
+    {
+      "ref": "R403",
+      "pin": "2",
+      "net": "GND",
+      "code": "C95204",
+      "unit": "RT0603BRD0710KL.1"
+    },
+    {
+      "ref": "R403",
+      "pin": "1",
+      "net": "BUS_UV_REF",
+      "code": "C95204",
+      "unit": "RT0603BRD0710KL.1"
+    },
+    {
+      "ref": "R404",
+      "pin": "2",
+      "net": "BUS_OV_REF",
+      "code": "C22843",
+      "unit": "0603WAF1501T5E.1"
+    },
+    {
+      "ref": "R404",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C22843",
+      "unit": "0603WAF1501T5E.1"
+    },
+    {
+      "ref": "R405",
+      "pin": "2",
+      "net": "GND",
+      "code": "C95204",
+      "unit": "RT0603BRD0710KL.1"
+    },
+    {
+      "ref": "R405",
+      "pin": "1",
+      "net": "BUS_OV_REF",
+      "code": "C95204",
+      "unit": "RT0603BRD0710KL.1"
+    },
+    {
+      "ref": "U400",
+      "pin": "8",
+      "net": "VCC3V3",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U400",
+      "pin": "4",
+      "net": "GND",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U400",
+      "pin": "3",
+      "net": "VBUS_ADC",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U400",
+      "pin": "2",
+      "net": "BUS_UV_REF",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U400",
+      "pin": "1",
+      "net": "FAULT_N",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U400",
+      "pin": "5",
+      "net": "BUS_OV_REF",
+      "code": "C2871718",
+      "unit": "TLV9022DR.2"
+    },
+    {
+      "ref": "U400",
+      "pin": "6",
+      "net": "VBUS_ADC",
+      "code": "C2871718",
+      "unit": "TLV9022DR.2"
+    },
+    {
+      "ref": "U400",
+      "pin": "7",
+      "net": "FAULT_N",
+      "code": "C2871718",
+      "unit": "TLV9022DR.2"
+    },
+    {
+      "ref": "C401",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C401",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "R410",
+      "pin": "2",
+      "net": "IU_ADC",
+      "code": "C705745",
+      "unit": "RT0603BRD071K8L.1"
+    },
+    {
+      "ref": "R410",
+      "pin": "1",
+      "net": "IU_RAW",
+      "code": "C705745",
+      "unit": "RT0603BRD071K8L.1"
+    },
+    {
+      "ref": "R411",
+      "pin": "2",
+      "net": "GND",
+      "code": "C705760",
+      "unit": "RT0603BRD072K7L.1"
+    },
+    {
+      "ref": "R411",
+      "pin": "1",
+      "net": "IU_ADC",
+      "code": "C705760",
+      "unit": "RT0603BRD072K7L.1"
+    },
+    {
+      "ref": "C410",
+      "pin": "1",
+      "net": "IU_ADC",
+      "code": "C62784",
+      "unit": "CC0603JRNPO9BN331.1"
+    },
+    {
+      "ref": "C410",
+      "pin": "2",
+      "net": "GND",
+      "code": "C62784",
+      "unit": "CC0603JRNPO9BN331.1"
+    },
+    {
+      "ref": "R412",
+      "pin": "2",
+      "net": "IV_ADC",
+      "code": "C705745",
+      "unit": "RT0603BRD071K8L.1"
+    },
+    {
+      "ref": "R412",
+      "pin": "1",
+      "net": "IV_RAW",
+      "code": "C705745",
+      "unit": "RT0603BRD071K8L.1"
+    },
+    {
+      "ref": "R413",
+      "pin": "2",
+      "net": "GND",
+      "code": "C705760",
+      "unit": "RT0603BRD072K7L.1"
+    },
+    {
+      "ref": "R413",
+      "pin": "1",
+      "net": "IV_ADC",
+      "code": "C705760",
+      "unit": "RT0603BRD072K7L.1"
+    },
+    {
+      "ref": "C411",
+      "pin": "1",
+      "net": "IV_ADC",
+      "code": "C62784",
+      "unit": "CC0603JRNPO9BN331.1"
+    },
+    {
+      "ref": "C411",
+      "pin": "2",
+      "net": "GND",
+      "code": "C62784",
+      "unit": "CC0603JRNPO9BN331.1"
+    },
+    {
+      "ref": "R414",
+      "pin": "2",
+      "net": "IW_ADC",
+      "code": "C705745",
+      "unit": "RT0603BRD071K8L.1"
+    },
+    {
+      "ref": "R414",
+      "pin": "1",
+      "net": "IW_RAW",
+      "code": "C705745",
+      "unit": "RT0603BRD071K8L.1"
+    },
+    {
+      "ref": "R415",
+      "pin": "2",
+      "net": "GND",
+      "code": "C705760",
+      "unit": "RT0603BRD072K7L.1"
+    },
+    {
+      "ref": "R415",
+      "pin": "1",
+      "net": "IW_ADC",
+      "code": "C705760",
+      "unit": "RT0603BRD072K7L.1"
+    },
+    {
+      "ref": "C412",
+      "pin": "1",
+      "net": "IW_ADC",
+      "code": "C62784",
+      "unit": "CC0603JRNPO9BN331.1"
+    },
+    {
+      "ref": "C412",
+      "pin": "2",
+      "net": "GND",
+      "code": "C62784",
+      "unit": "CC0603JRNPO9BN331.1"
+    },
+    {
+      "ref": "U420",
+      "pin": "8",
+      "net": "VCC3V3",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U420",
+      "pin": "4",
+      "net": "GND",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U420",
+      "pin": "3",
+      "net": "IU_ADC",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U420",
+      "pin": "2",
+      "net": "I_WINDOW_LO",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U420",
+      "pin": "1",
+      "net": "FAULT_N",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U420",
+      "pin": "5",
+      "net": "I_WINDOW_HI",
+      "code": "C2871718",
+      "unit": "TLV9022DR.2"
+    },
+    {
+      "ref": "U420",
+      "pin": "6",
+      "net": "IU_ADC",
+      "code": "C2871718",
+      "unit": "TLV9022DR.2"
+    },
+    {
+      "ref": "U420",
+      "pin": "7",
+      "net": "FAULT_N",
+      "code": "C2871718",
+      "unit": "TLV9022DR.2"
+    },
+    {
+      "ref": "C420",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C420",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "U421",
+      "pin": "8",
+      "net": "VCC3V3",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U421",
+      "pin": "4",
+      "net": "GND",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U421",
+      "pin": "3",
+      "net": "IV_ADC",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U421",
+      "pin": "2",
+      "net": "I_WINDOW_LO",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U421",
+      "pin": "1",
+      "net": "FAULT_N",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U421",
+      "pin": "5",
+      "net": "I_WINDOW_HI",
+      "code": "C2871718",
+      "unit": "TLV9022DR.2"
+    },
+    {
+      "ref": "U421",
+      "pin": "6",
+      "net": "IV_ADC",
+      "code": "C2871718",
+      "unit": "TLV9022DR.2"
+    },
+    {
+      "ref": "U421",
+      "pin": "7",
+      "net": "FAULT_N",
+      "code": "C2871718",
+      "unit": "TLV9022DR.2"
+    },
+    {
+      "ref": "C421",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C421",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "U422",
+      "pin": "8",
+      "net": "VCC3V3",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U422",
+      "pin": "4",
+      "net": "GND",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U422",
+      "pin": "3",
+      "net": "IW_ADC",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U422",
+      "pin": "2",
+      "net": "I_WINDOW_LO",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U422",
+      "pin": "1",
+      "net": "FAULT_N",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U422",
+      "pin": "5",
+      "net": "I_WINDOW_HI",
+      "code": "C2871718",
+      "unit": "TLV9022DR.2"
+    },
+    {
+      "ref": "U422",
+      "pin": "6",
+      "net": "IW_ADC",
+      "code": "C2871718",
+      "unit": "TLV9022DR.2"
+    },
+    {
+      "ref": "U422",
+      "pin": "7",
+      "net": "FAULT_N",
+      "code": "C2871718",
+      "unit": "TLV9022DR.2"
+    },
+    {
+      "ref": "C422",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C422",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "R420",
+      "pin": "2",
+      "net": "I_WINDOW_LO",
+      "code": "C326721",
+      "unit": "RT0603BRD0791KL.1"
+    },
+    {
+      "ref": "R420",
+      "pin": "1",
+      "net": "VCC5",
+      "code": "C326721",
+      "unit": "RT0603BRD0791KL.1"
+    },
+    {
+      "ref": "R421",
+      "pin": "2",
+      "net": "GND",
+      "code": "C95204",
+      "unit": "RT0603BRD0710KL.1"
+    },
+    {
+      "ref": "R421",
+      "pin": "1",
+      "net": "I_WINDOW_LO",
+      "code": "C95204",
+      "unit": "RT0603BRD0710KL.1"
+    },
+    {
+      "ref": "R422",
+      "pin": "2",
+      "net": "I_WINDOW_HI",
+      "code": "C95204",
+      "unit": "RT0603BRD0710KL.1"
+    },
+    {
+      "ref": "R422",
+      "pin": "1",
+      "net": "VCC5",
+      "code": "C95204",
+      "unit": "RT0603BRD0710KL.1"
+    },
+    {
+      "ref": "R423",
+      "pin": "2",
+      "net": "GND",
+      "code": "C95204",
+      "unit": "RT0603BRD0710KL.1"
+    },
+    {
+      "ref": "R423",
+      "pin": "1",
+      "net": "I_WINDOW_HI",
+      "code": "C95204",
+      "unit": "RT0603BRD0710KL.1"
+    },
+    {
+      "ref": "R430",
+      "pin": "2",
+      "net": "FAULT_N",
+      "code": "C23162",
+      "unit": "0603WAF4701T5E.1"
+    },
+    {
+      "ref": "R430",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C23162",
+      "unit": "0603WAF4701T5E.1"
+    },
+    {
+      "ref": "U430",
+      "pin": "1",
+      "net": "GND",
+      "code": "C132016",
+      "unit": "TLV803SDBZR.1"
+    },
+    {
+      "ref": "U430",
+      "pin": "2",
+      "net": "FAULT_N",
+      "code": "C132016",
+      "unit": "TLV803SDBZR.1"
+    },
+    {
+      "ref": "U430",
+      "pin": "3",
+      "net": "VCC3V3",
+      "code": "C132016",
+      "unit": "TLV803SDBZR.1"
+    },
+    {
+      "ref": "C430",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C430",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "D430",
+      "pin": "1",
+      "net": "GND",
+      "code": "C83574",
+      "unit": "BAT54S-7-F.1"
+    },
+    {
+      "ref": "D430",
+      "pin": "3",
+      "net": "FAULT_N",
+      "code": "C83574",
+      "unit": "BAT54S-7-F.1"
+    },
+    {
+      "ref": "D430",
+      "pin": "2",
+      "net": "NRST",
+      "code": "C83574",
+      "unit": "BAT54S-7-F.1"
+    },
+    {
+      "ref": "R431",
+      "pin": "2",
+      "net": "GND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R431",
+      "pin": "1",
+      "net": "ARM_CLK",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "U431",
+      "pin": "1",
+      "net": "ARM_CLK",
+      "code": "C70285",
+      "unit": "SN74LVC1G74DCUR_C70285.1"
+    },
+    {
+      "ref": "U431",
+      "pin": "2",
+      "net": "VCC3V3",
+      "code": "C70285",
+      "unit": "SN74LVC1G74DCUR_C70285.1"
+    },
+    {
+      "ref": "U431",
+      "pin": "3",
+      "net": "NC",
+      "code": "C70285",
+      "unit": "SN74LVC1G74DCUR_C70285.1"
+    },
+    {
+      "ref": "U431",
+      "pin": "4",
+      "net": "GND",
+      "code": "C70285",
+      "unit": "SN74LVC1G74DCUR_C70285.1"
+    },
+    {
+      "ref": "U431",
+      "pin": "5",
+      "net": "ARM_Q",
+      "code": "C70285",
+      "unit": "SN74LVC1G74DCUR_C70285.1"
+    },
+    {
+      "ref": "U431",
+      "pin": "6",
+      "net": "FAULT_N",
+      "code": "C70285",
+      "unit": "SN74LVC1G74DCUR_C70285.1"
+    },
+    {
+      "ref": "U431",
+      "pin": "7",
+      "net": "VCC3V3",
+      "code": "C70285",
+      "unit": "SN74LVC1G74DCUR_C70285.1"
+    },
+    {
+      "ref": "U431",
+      "pin": "8",
+      "net": "VCC3V3",
+      "code": "C70285",
+      "unit": "SN74LVC1G74DCUR_C70285.1"
+    },
+    {
+      "ref": "C431",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C431",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "U440",
+      "pin": "1",
+      "net": "DRV_OE_N",
+      "code": "C484743",
+      "unit": "SN74AHCT244PWR.1"
+    },
+    {
+      "ref": "U440",
+      "pin": "2",
+      "net": "PWM_UH",
+      "code": "C484743",
+      "unit": "SN74AHCT244PWR.1"
+    },
+    {
+      "ref": "U440",
+      "pin": "3",
+      "net": "NC",
+      "code": "C484743",
+      "unit": "SN74AHCT244PWR.1"
+    },
+    {
+      "ref": "U440",
+      "pin": "4",
+      "net": "PWM_UL",
+      "code": "C484743",
+      "unit": "SN74AHCT244PWR.1"
+    },
+    {
+      "ref": "U440",
+      "pin": "5",
+      "net": "NC",
+      "code": "C484743",
+      "unit": "SN74AHCT244PWR.1"
+    },
+    {
+      "ref": "U440",
+      "pin": "6",
+      "net": "PWM_VH",
+      "code": "C484743",
+      "unit": "SN74AHCT244PWR.1"
+    },
+    {
+      "ref": "U440",
+      "pin": "7",
+      "net": "WL_GATE_IN",
+      "code": "C484743",
+      "unit": "SN74AHCT244PWR.1"
+    },
+    {
+      "ref": "U440",
+      "pin": "8",
+      "net": "PWM_VL",
+      "code": "C484743",
+      "unit": "SN74AHCT244PWR.1"
+    },
+    {
+      "ref": "U440",
+      "pin": "9",
+      "net": "WH_GATE_IN",
+      "code": "C484743",
+      "unit": "SN74AHCT244PWR.1"
+    },
+    {
+      "ref": "U440",
+      "pin": "10",
+      "net": "GND",
+      "code": "C484743",
+      "unit": "SN74AHCT244PWR.1"
+    },
+    {
+      "ref": "U440",
+      "pin": "11",
+      "net": "PWM_WH",
+      "code": "C484743",
+      "unit": "SN74AHCT244PWR.1"
+    },
+    {
+      "ref": "U440",
+      "pin": "12",
+      "net": "VL_GATE_IN",
+      "code": "C484743",
+      "unit": "SN74AHCT244PWR.1"
+    },
+    {
+      "ref": "U440",
+      "pin": "13",
+      "net": "PWM_WL",
+      "code": "C484743",
+      "unit": "SN74AHCT244PWR.1"
+    },
+    {
+      "ref": "U440",
+      "pin": "14",
+      "net": "VH_GATE_IN",
+      "code": "C484743",
+      "unit": "SN74AHCT244PWR.1"
+    },
+    {
+      "ref": "U440",
+      "pin": "15",
+      "net": "GND",
+      "code": "C484743",
+      "unit": "SN74AHCT244PWR.1"
+    },
+    {
+      "ref": "U440",
+      "pin": "16",
+      "net": "UL_GATE_IN",
+      "code": "C484743",
+      "unit": "SN74AHCT244PWR.1"
+    },
+    {
+      "ref": "U440",
+      "pin": "17",
+      "net": "GND",
+      "code": "C484743",
+      "unit": "SN74AHCT244PWR.1"
+    },
+    {
+      "ref": "U440",
+      "pin": "18",
+      "net": "UH_GATE_IN",
+      "code": "C484743",
+      "unit": "SN74AHCT244PWR.1"
+    },
+    {
+      "ref": "U440",
+      "pin": "19",
+      "net": "DRV_OE_N",
+      "code": "C484743",
+      "unit": "SN74AHCT244PWR.1"
+    },
+    {
+      "ref": "U440",
+      "pin": "20",
+      "net": "VCC5",
+      "code": "C484743",
+      "unit": "SN74AHCT244PWR.1"
+    },
+    {
+      "ref": "C440",
+      "pin": "1",
+      "net": "VCC5",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C440",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "Q440",
+      "pin": "3",
+      "net": "DRV_OE_N",
+      "code": "C20917",
+      "unit": "AO3400A.1"
+    },
+    {
+      "ref": "Q440",
+      "pin": "1",
+      "net": "ARM_Q",
+      "code": "C20917",
+      "unit": "AO3400A.1"
+    },
+    {
+      "ref": "Q440",
+      "pin": "2",
+      "net": "GND",
+      "code": "C20917",
+      "unit": "AO3400A.1"
+    },
+    {
+      "ref": "R440",
+      "pin": "2",
+      "net": "GND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R440",
+      "pin": "1",
+      "net": "ARM_Q",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R441",
+      "pin": "2",
+      "net": "DRV_OE_N",
+      "code": "C23162",
+      "unit": "0603WAF4701T5E.1"
+    },
+    {
+      "ref": "R441",
+      "pin": "1",
+      "net": "VCC5",
+      "code": "C23162",
+      "unit": "0603WAF4701T5E.1"
+    },
+    {
+      "ref": "R442",
+      "pin": "2",
+      "net": "GND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R442",
+      "pin": "1",
+      "net": "PWM_UH",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R448",
+      "pin": "2",
+      "net": "GND",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R448",
+      "pin": "1",
+      "net": "UH_GATE_IN",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R443",
+      "pin": "2",
+      "net": "GND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R443",
+      "pin": "1",
+      "net": "PWM_UL",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R449",
+      "pin": "2",
+      "net": "GND",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R449",
+      "pin": "1",
+      "net": "UL_GATE_IN",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R444",
+      "pin": "2",
+      "net": "GND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R444",
+      "pin": "1",
+      "net": "PWM_VH",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R450",
+      "pin": "2",
+      "net": "GND",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R450",
+      "pin": "1",
+      "net": "VH_GATE_IN",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R445",
+      "pin": "2",
+      "net": "GND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R445",
+      "pin": "1",
+      "net": "PWM_VL",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R451",
+      "pin": "2",
+      "net": "GND",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R451",
+      "pin": "1",
+      "net": "VL_GATE_IN",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R446",
+      "pin": "2",
+      "net": "GND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R446",
+      "pin": "1",
+      "net": "PWM_WH",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R452",
+      "pin": "2",
+      "net": "GND",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R452",
+      "pin": "1",
+      "net": "WH_GATE_IN",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R447",
+      "pin": "2",
+      "net": "GND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R447",
+      "pin": "1",
+      "net": "PWM_WL",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R453",
+      "pin": "2",
+      "net": "GND",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R453",
+      "pin": "1",
+      "net": "WL_GATE_IN",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R460",
+      "pin": "2",
+      "net": "BRAKE_SENSE",
+      "code": "C122538",
+      "unit": "RT0603BRD07100KL.1"
+    },
+    {
+      "ref": "R460",
+      "pin": "1",
+      "net": "VBUS",
+      "code": "C122538",
+      "unit": "RT0603BRD07100KL.1"
+    },
+    {
+      "ref": "R461",
+      "pin": "2",
+      "net": "GND",
+      "code": "C95204",
+      "unit": "RT0603BRD0710KL.1"
+    },
+    {
+      "ref": "R461",
+      "pin": "1",
+      "net": "BRAKE_SENSE",
+      "code": "C95204",
+      "unit": "RT0603BRD0710KL.1"
+    },
+    {
+      "ref": "R462",
+      "pin": "2",
+      "net": "BRAKE_SENSE",
+      "code": "C22961",
+      "unit": "0603WAF2203T5E.1"
+    },
+    {
+      "ref": "R462",
+      "pin": "1",
+      "net": "BRAKE_AUTO",
+      "code": "C22961",
+      "unit": "0603WAF2203T5E.1"
+    },
+    {
+      "ref": "R463",
+      "pin": "2",
+      "net": "BRAKE_REF",
+      "code": "C95204",
+      "unit": "RT0603BRD0710KL.1"
+    },
+    {
+      "ref": "R463",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C95204",
+      "unit": "RT0603BRD0710KL.1"
+    },
+    {
+      "ref": "R464",
+      "pin": "2",
+      "net": "GND",
+      "code": "C22967",
+      "unit": "0603WAF2702T5E.1"
+    },
+    {
+      "ref": "R464",
+      "pin": "1",
+      "net": "BRAKE_REF",
+      "code": "C22967",
+      "unit": "0603WAF2702T5E.1"
+    },
+    {
+      "ref": "U460",
+      "pin": "8",
+      "net": "VCC5",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U460",
+      "pin": "4",
+      "net": "GND",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U460",
+      "pin": "3",
+      "net": "BRAKE_SENSE",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U460",
+      "pin": "2",
+      "net": "BRAKE_REF",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U460",
+      "pin": "1",
+      "net": "BRAKE_AUTO",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U460",
+      "pin": "5",
+      "net": "GND",
+      "code": "C2871718",
+      "unit": "TLV9022DR.2"
+    },
+    {
+      "ref": "U460",
+      "pin": "6",
+      "net": "VCC3V3",
+      "code": "C2871718",
+      "unit": "TLV9022DR.2"
+    },
+    {
+      "ref": "U460",
+      "pin": "7",
+      "net": "NC",
+      "code": "C2871718",
+      "unit": "TLV9022DR.2"
+    },
+    {
+      "ref": "C460",
+      "pin": "1",
+      "net": "VCC5",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C460",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "R465",
+      "pin": "2",
+      "net": "BRAKE_AUTO",
+      "code": "C23162",
+      "unit": "0603WAF4701T5E.1"
+    },
+    {
+      "ref": "R465",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C23162",
+      "unit": "0603WAF4701T5E.1"
+    },
+    {
+      "ref": "R466",
+      "pin": "2",
+      "net": "GND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R466",
+      "pin": "1",
+      "net": "BRAKE_REQ",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "U461",
+      "pin": "1",
+      "net": "BRAKE_AUTO",
+      "code": "C10096",
+      "unit": "SN74LVC1G32DBVR.1"
+    },
+    {
+      "ref": "U461",
+      "pin": "2",
+      "net": "BRAKE_REQ",
+      "code": "C10096",
+      "unit": "SN74LVC1G32DBVR.1"
+    },
+    {
+      "ref": "U461",
+      "pin": "3",
+      "net": "GND",
+      "code": "C10096",
+      "unit": "SN74LVC1G32DBVR.1"
+    },
+    {
+      "ref": "U461",
+      "pin": "4",
+      "net": "BRAKE_ON",
+      "code": "C10096",
+      "unit": "SN74LVC1G32DBVR.1"
+    },
+    {
+      "ref": "U461",
+      "pin": "5",
+      "net": "VCC3V3",
+      "code": "C10096",
+      "unit": "SN74LVC1G32DBVR.1"
+    },
+    {
+      "ref": "C461",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C461",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "R467",
+      "pin": "2",
+      "net": "GND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R467",
+      "pin": "1",
+      "net": "BRAKE_ON",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R470",
+      "pin": "2",
+      "net": "TEMP_ADC",
+      "code": "C22967",
+      "unit": "0603WAF2702T5E.1"
+    },
+    {
+      "ref": "R470",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C22967",
+      "unit": "0603WAF2702T5E.1"
+    },
+    {
+      "ref": "RT470",
+      "pin": "2",
+      "net": "GND",
+      "code": "C13564",
+      "unit": "NCP18XH103F03RB.1"
+    },
+    {
+      "ref": "RT470",
+      "pin": "1",
+      "net": "TEMP_ADC",
+      "code": "C13564",
+      "unit": "NCP18XH103F03RB.1"
+    },
+    {
+      "ref": "C470",
+      "pin": "1",
+      "net": "TEMP_ADC",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C470",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "R471",
+      "pin": "2",
+      "net": "TEMP_HOT_REF",
+      "code": "C22967",
+      "unit": "0603WAF2702T5E.1"
+    },
+    {
+      "ref": "R471",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C22967",
+      "unit": "0603WAF2702T5E.1"
+    },
+    {
+      "ref": "R472",
+      "pin": "2",
+      "net": "GND",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R472",
+      "pin": "1",
+      "net": "TEMP_HOT_REF",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R473",
+      "pin": "2",
+      "net": "TEMP_OPEN_REF",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R473",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R474",
+      "pin": "2",
+      "net": "GND",
+      "code": "C22967",
+      "unit": "0603WAF2702T5E.1"
+    },
+    {
+      "ref": "R474",
+      "pin": "1",
+      "net": "TEMP_OPEN_REF",
+      "code": "C22967",
+      "unit": "0603WAF2702T5E.1"
+    },
+    {
+      "ref": "U470",
+      "pin": "8",
+      "net": "VCC3V3",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U470",
+      "pin": "4",
+      "net": "GND",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U470",
+      "pin": "3",
+      "net": "TEMP_ADC",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U470",
+      "pin": "2",
+      "net": "TEMP_HOT_REF",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U470",
+      "pin": "1",
+      "net": "FAULT_N",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U470",
+      "pin": "5",
+      "net": "TEMP_OPEN_REF",
+      "code": "C2871718",
+      "unit": "TLV9022DR.2"
+    },
+    {
+      "ref": "U470",
+      "pin": "6",
+      "net": "TEMP_ADC",
+      "code": "C2871718",
+      "unit": "TLV9022DR.2"
+    },
+    {
+      "ref": "U470",
+      "pin": "7",
+      "net": "FAULT_N",
+      "code": "C2871718",
+      "unit": "TLV9022DR.2"
+    },
+    {
+      "ref": "C471",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C471",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "R475",
+      "pin": "2",
+      "net": "SENS5_ADC",
+      "code": "C95204",
+      "unit": "RT0603BRD0710KL.1"
+    },
+    {
+      "ref": "R475",
+      "pin": "1",
+      "net": "VCC5",
+      "code": "C95204",
+      "unit": "RT0603BRD0710KL.1"
+    },
+    {
+      "ref": "R476",
+      "pin": "2",
+      "net": "GND",
+      "code": "C95204",
+      "unit": "RT0603BRD0710KL.1"
+    },
+    {
+      "ref": "R476",
+      "pin": "1",
+      "net": "SENS5_ADC",
+      "code": "C95204",
+      "unit": "RT0603BRD0710KL.1"
+    },
+    {
+      "ref": "C472",
+      "pin": "1",
+      "net": "SENS5_ADC",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C472",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "R477",
+      "pin": "2",
+      "net": "SENS5_LO",
+      "code": "C22975",
+      "unit": "0603WAF2001T5E.1"
+    },
+    {
+      "ref": "R477",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C22975",
+      "unit": "0603WAF2001T5E.1"
+    },
+    {
+      "ref": "R478",
+      "pin": "2",
+      "net": "GND",
+      "code": "C23162",
+      "unit": "0603WAF4701T5E.1"
+    },
+    {
+      "ref": "R478",
+      "pin": "1",
+      "net": "SENS5_LO",
+      "code": "C23162",
+      "unit": "0603WAF4701T5E.1"
+    },
+    {
+      "ref": "R479",
+      "pin": "2",
+      "net": "SENS5_HI",
+      "code": "C705760",
+      "unit": "RT0603BRD072K7L.1"
+    },
+    {
+      "ref": "R479",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C705760",
+      "unit": "RT0603BRD072K7L.1"
+    },
+    {
+      "ref": "R480",
+      "pin": "2",
+      "net": "GND",
+      "code": "C22790",
+      "unit": "0603WAF1202T5E.1"
+    },
+    {
+      "ref": "R480",
+      "pin": "1",
+      "net": "SENS5_HI",
+      "code": "C22790",
+      "unit": "0603WAF1202T5E.1"
+    },
+    {
+      "ref": "U471",
+      "pin": "8",
+      "net": "VCC3V3",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U471",
+      "pin": "4",
+      "net": "GND",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U471",
+      "pin": "3",
+      "net": "SENS5_ADC",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U471",
+      "pin": "2",
+      "net": "SENS5_LO",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U471",
+      "pin": "1",
+      "net": "FAULT_N",
+      "code": "C2871718",
+      "unit": "TLV9022DR.1"
+    },
+    {
+      "ref": "U471",
+      "pin": "5",
+      "net": "SENS5_HI",
+      "code": "C2871718",
+      "unit": "TLV9022DR.2"
+    },
+    {
+      "ref": "U471",
+      "pin": "6",
+      "net": "SENS5_ADC",
+      "code": "C2871718",
+      "unit": "TLV9022DR.2"
+    },
+    {
+      "ref": "U471",
+      "pin": "7",
+      "net": "FAULT_N",
+      "code": "C2871718",
+      "unit": "TLV9022DR.2"
+    },
+    {
+      "ref": "C473",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C473",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "2",
+      "net": "HALL_W_3V",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "3",
+      "net": "NC",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "4",
+      "net": "NC",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "5",
+      "net": "NC",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "6",
+      "net": "NC",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "7",
+      "net": "NRST",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "8",
+      "net": "IU_ADC",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "9",
+      "net": "IV_ADC",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "10",
+      "net": "USART2_TX",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "11",
+      "net": "USART2_RX",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "12",
+      "net": "ARM_CLK",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "13",
+      "net": "TEMP_ADC",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "14",
+      "net": "SENS5_ADC",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "15",
+      "net": "NC",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "16",
+      "net": "NC",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "17",
+      "net": "IW_ADC",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "18",
+      "net": "NC",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "19",
+      "net": "BRAKE_REQ",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "20",
+      "net": "VCC3V3",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "21",
+      "net": "VCC3V3",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "22",
+      "net": "FAULT_N",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "23",
+      "net": "VCC3V3",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "24",
+      "net": "NC",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "25",
+      "net": "VBUS_ADC",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "26",
+      "net": "PWM_UL",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "27",
+      "net": "PWM_VL",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "28",
+      "net": "PWM_WL",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "29",
+      "net": "ENCZ_3V",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "30",
+      "net": "PWM_UH",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "31",
+      "net": "PWM_VH",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "32",
+      "net": "PWM_WH",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "33",
+      "net": "NC",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "34",
+      "net": "NC",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "35",
+      "net": "VCC3V3",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "36",
+      "net": "SWDIO",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "37",
+      "net": "SWCLK",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "38",
+      "net": "NC",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "39",
+      "net": "HALL_U_3V",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "40",
+      "net": "HALL_V_3V",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "41",
+      "net": "NC",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "42",
+      "net": "NC",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "43",
+      "net": "NC",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "44",
+      "net": "ENCA_3V",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "45",
+      "net": "ENCB_3V",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "46",
+      "net": "BOOT0",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "47",
+      "net": "NC",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "48",
+      "net": "VCC3V3",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "U700",
+      "pin": "49",
+      "net": "GND",
+      "code": "C55638834",
+      "unit": "N32H473CEU7_C55638834.1"
+    },
+    {
+      "ref": "C700",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C700",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C701",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C701",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C702",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C702",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C703",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C19666",
+      "unit": "CL10A475KO8NNNC.1"
+    },
+    {
+      "ref": "C703",
+      "pin": "2",
+      "net": "GND",
+      "code": "C19666",
+      "unit": "CL10A475KO8NNNC.1"
+    },
+    {
+      "ref": "C704",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C704",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C705",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C23630",
+      "unit": "CL10A225KO8NNNC.1"
+    },
+    {
+      "ref": "C705",
+      "pin": "2",
+      "net": "GND",
+      "code": "C23630",
+      "unit": "CL10A225KO8NNNC.1"
+    },
+    {
+      "ref": "C706",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C706",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C707",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C23630",
+      "unit": "CL10A225KO8NNNC.1"
+    },
+    {
+      "ref": "C707",
+      "pin": "2",
+      "net": "GND",
+      "code": "C23630",
+      "unit": "CL10A225KO8NNNC.1"
+    },
+    {
+      "ref": "C708",
+      "pin": "1",
+      "net": "NRST",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C708",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "R700",
+      "pin": "2",
+      "net": "GND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R700",
+      "pin": "1",
+      "net": "BOOT0",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R701",
+      "pin": "2",
+      "net": "GND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R701",
+      "pin": "1",
+      "net": "ARM_CLK",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R702",
+      "pin": "2",
+      "net": "GND",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R702",
+      "pin": "1",
+      "net": "BRAKE_REQ",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "J720",
+      "pin": "1",
+      "net": "HALL_W",
+      "code": "C2913374",
+      "unit": "JL396R-39608G01.1"
+    },
+    {
+      "ref": "J720",
+      "pin": "2",
+      "net": "HALL_V",
+      "code": "C2913374",
+      "unit": "JL396R-39608G01.1"
+    },
+    {
+      "ref": "J720",
+      "pin": "3",
+      "net": "HALL_U",
+      "code": "C2913374",
+      "unit": "JL396R-39608G01.1"
+    },
+    {
+      "ref": "J720",
+      "pin": "4",
+      "net": "GND",
+      "code": "C2913374",
+      "unit": "JL396R-39608G01.1"
+    },
+    {
+      "ref": "J720",
+      "pin": "5",
+      "net": "VCC5",
+      "code": "C2913374",
+      "unit": "JL396R-39608G01.1"
+    },
+    {
+      "ref": "J720",
+      "pin": "6",
+      "net": "ENCZ",
+      "code": "C2913374",
+      "unit": "JL396R-39608G01.1"
+    },
+    {
+      "ref": "J720",
+      "pin": "7",
+      "net": "ENCB",
+      "code": "C2913374",
+      "unit": "JL396R-39608G01.1"
+    },
+    {
+      "ref": "J720",
+      "pin": "8",
+      "net": "ENCA",
+      "code": "C2913374",
+      "unit": "JL396R-39608G01.1"
+    },
+    {
+      "ref": "R720",
+      "pin": "2",
+      "net": "HALL_U",
+      "code": "C23162",
+      "unit": "0603WAF4701T5E.1"
+    },
+    {
+      "ref": "R720",
+      "pin": "1",
+      "net": "VCC5",
+      "code": "C23162",
+      "unit": "0603WAF4701T5E.1"
+    },
+    {
+      "ref": "R730",
+      "pin": "2",
+      "net": "HALL_U_F",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R730",
+      "pin": "1",
+      "net": "HALL_U",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "C720",
+      "pin": "1",
+      "net": "HALL_U_F",
+      "code": "C105622",
+      "unit": "CC0603JRNPO9BN470.1"
+    },
+    {
+      "ref": "C720",
+      "pin": "2",
+      "net": "GND",
+      "code": "C105622",
+      "unit": "CC0603JRNPO9BN470.1"
+    },
+    {
+      "ref": "R721",
+      "pin": "2",
+      "net": "HALL_V",
+      "code": "C23162",
+      "unit": "0603WAF4701T5E.1"
+    },
+    {
+      "ref": "R721",
+      "pin": "1",
+      "net": "VCC5",
+      "code": "C23162",
+      "unit": "0603WAF4701T5E.1"
+    },
+    {
+      "ref": "R731",
+      "pin": "2",
+      "net": "HALL_V_F",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R731",
+      "pin": "1",
+      "net": "HALL_V",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "C721",
+      "pin": "1",
+      "net": "HALL_V_F",
+      "code": "C105622",
+      "unit": "CC0603JRNPO9BN470.1"
+    },
+    {
+      "ref": "C721",
+      "pin": "2",
+      "net": "GND",
+      "code": "C105622",
+      "unit": "CC0603JRNPO9BN470.1"
+    },
+    {
+      "ref": "R722",
+      "pin": "2",
+      "net": "HALL_W",
+      "code": "C23162",
+      "unit": "0603WAF4701T5E.1"
+    },
+    {
+      "ref": "R722",
+      "pin": "1",
+      "net": "VCC5",
+      "code": "C23162",
+      "unit": "0603WAF4701T5E.1"
+    },
+    {
+      "ref": "R732",
+      "pin": "2",
+      "net": "HALL_W_F",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R732",
+      "pin": "1",
+      "net": "HALL_W",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "C722",
+      "pin": "1",
+      "net": "HALL_W_F",
+      "code": "C105622",
+      "unit": "CC0603JRNPO9BN470.1"
+    },
+    {
+      "ref": "C722",
+      "pin": "2",
+      "net": "GND",
+      "code": "C105622",
+      "unit": "CC0603JRNPO9BN470.1"
+    },
+    {
+      "ref": "R723",
+      "pin": "2",
+      "net": "ENCA",
+      "code": "C23162",
+      "unit": "0603WAF4701T5E.1"
+    },
+    {
+      "ref": "R723",
+      "pin": "1",
+      "net": "VCC5",
+      "code": "C23162",
+      "unit": "0603WAF4701T5E.1"
+    },
+    {
+      "ref": "R733",
+      "pin": "2",
+      "net": "ENCA_F",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R733",
+      "pin": "1",
+      "net": "ENCA",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "C723",
+      "pin": "1",
+      "net": "ENCA_F",
+      "code": "C105622",
+      "unit": "CC0603JRNPO9BN470.1"
+    },
+    {
+      "ref": "C723",
+      "pin": "2",
+      "net": "GND",
+      "code": "C105622",
+      "unit": "CC0603JRNPO9BN470.1"
+    },
+    {
+      "ref": "R724",
+      "pin": "2",
+      "net": "ENCB",
+      "code": "C23162",
+      "unit": "0603WAF4701T5E.1"
+    },
+    {
+      "ref": "R724",
+      "pin": "1",
+      "net": "VCC5",
+      "code": "C23162",
+      "unit": "0603WAF4701T5E.1"
+    },
+    {
+      "ref": "R734",
+      "pin": "2",
+      "net": "ENCB_F",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R734",
+      "pin": "1",
+      "net": "ENCB",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "C724",
+      "pin": "1",
+      "net": "ENCB_F",
+      "code": "C105622",
+      "unit": "CC0603JRNPO9BN470.1"
+    },
+    {
+      "ref": "C724",
+      "pin": "2",
+      "net": "GND",
+      "code": "C105622",
+      "unit": "CC0603JRNPO9BN470.1"
+    },
+    {
+      "ref": "R725",
+      "pin": "2",
+      "net": "ENCZ",
+      "code": "C23162",
+      "unit": "0603WAF4701T5E.1"
+    },
+    {
+      "ref": "R725",
+      "pin": "1",
+      "net": "VCC5",
+      "code": "C23162",
+      "unit": "0603WAF4701T5E.1"
+    },
+    {
+      "ref": "R735",
+      "pin": "2",
+      "net": "ENCZ_F",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R735",
+      "pin": "1",
+      "net": "ENCZ",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "C725",
+      "pin": "1",
+      "net": "ENCZ_F",
+      "code": "C105622",
+      "unit": "CC0603JRNPO9BN470.1"
+    },
+    {
+      "ref": "C725",
+      "pin": "2",
+      "net": "GND",
+      "code": "C105622",
+      "unit": "CC0603JRNPO9BN470.1"
+    },
+    {
+      "ref": "U720",
+      "pin": "1",
+      "net": "HALL_U_F",
+      "code": "C10429",
+      "unit": "SN74LVC2G17DBVR.1"
+    },
+    {
+      "ref": "U720",
+      "pin": "2",
+      "net": "GND",
+      "code": "C10429",
+      "unit": "SN74LVC2G17DBVR.1"
+    },
+    {
+      "ref": "U720",
+      "pin": "3",
+      "net": "HALL_V_F",
+      "code": "C10429",
+      "unit": "SN74LVC2G17DBVR.1"
+    },
+    {
+      "ref": "U720",
+      "pin": "4",
+      "net": "HALL_V_3V",
+      "code": "C10429",
+      "unit": "SN74LVC2G17DBVR.1"
+    },
+    {
+      "ref": "U720",
+      "pin": "5",
+      "net": "VCC3V3",
+      "code": "C10429",
+      "unit": "SN74LVC2G17DBVR.1"
+    },
+    {
+      "ref": "U720",
+      "pin": "6",
+      "net": "HALL_U_3V",
+      "code": "C10429",
+      "unit": "SN74LVC2G17DBVR.1"
+    },
+    {
+      "ref": "C730",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C730",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "U721",
+      "pin": "1",
+      "net": "HALL_W_F",
+      "code": "C10429",
+      "unit": "SN74LVC2G17DBVR.1"
+    },
+    {
+      "ref": "U721",
+      "pin": "2",
+      "net": "GND",
+      "code": "C10429",
+      "unit": "SN74LVC2G17DBVR.1"
+    },
+    {
+      "ref": "U721",
+      "pin": "3",
+      "net": "ENCA_F",
+      "code": "C10429",
+      "unit": "SN74LVC2G17DBVR.1"
+    },
+    {
+      "ref": "U721",
+      "pin": "4",
+      "net": "ENCA_3V",
+      "code": "C10429",
+      "unit": "SN74LVC2G17DBVR.1"
+    },
+    {
+      "ref": "U721",
+      "pin": "5",
+      "net": "VCC3V3",
+      "code": "C10429",
+      "unit": "SN74LVC2G17DBVR.1"
+    },
+    {
+      "ref": "U721",
+      "pin": "6",
+      "net": "HALL_W_3V",
+      "code": "C10429",
+      "unit": "SN74LVC2G17DBVR.1"
+    },
+    {
+      "ref": "C731",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C731",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "U722",
+      "pin": "1",
+      "net": "ENCB_F",
+      "code": "C10429",
+      "unit": "SN74LVC2G17DBVR.1"
+    },
+    {
+      "ref": "U722",
+      "pin": "2",
+      "net": "GND",
+      "code": "C10429",
+      "unit": "SN74LVC2G17DBVR.1"
+    },
+    {
+      "ref": "U722",
+      "pin": "3",
+      "net": "ENCZ_F",
+      "code": "C10429",
+      "unit": "SN74LVC2G17DBVR.1"
+    },
+    {
+      "ref": "U722",
+      "pin": "4",
+      "net": "ENCZ_3V",
+      "code": "C10429",
+      "unit": "SN74LVC2G17DBVR.1"
+    },
+    {
+      "ref": "U722",
+      "pin": "5",
+      "net": "VCC3V3",
+      "code": "C10429",
+      "unit": "SN74LVC2G17DBVR.1"
+    },
+    {
+      "ref": "U722",
+      "pin": "6",
+      "net": "ENCB_3V",
+      "code": "C10429",
+      "unit": "SN74LVC2G17DBVR.1"
+    },
+    {
+      "ref": "C732",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C732",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C733",
+      "pin": "1",
+      "net": "VCC5",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C733",
+      "pin": "2",
+      "net": "GND",
+      "code": "C14663",
+      "unit": "CC0603KRX7R9BB104.1"
+    },
+    {
+      "ref": "C734",
+      "pin": "1",
+      "net": "VCC5",
+      "code": "C19666",
+      "unit": "CL10A475KO8NNNC.1"
+    },
+    {
+      "ref": "C734",
+      "pin": "2",
+      "net": "GND",
+      "code": "C19666",
+      "unit": "CL10A475KO8NNNC.1"
+    },
+    {
+      "ref": "J750",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C124379",
+      "unit": "210S-1*5P L=11.6MMGold-plated black.1"
+    },
+    {
+      "ref": "J750",
+      "pin": "2",
+      "net": "SWDIO",
+      "code": "C124379",
+      "unit": "210S-1*5P L=11.6MMGold-plated black.1"
+    },
+    {
+      "ref": "J750",
+      "pin": "3",
+      "net": "GND",
+      "code": "C124379",
+      "unit": "210S-1*5P L=11.6MMGold-plated black.1"
+    },
+    {
+      "ref": "J750",
+      "pin": "4",
+      "net": "SWCLK",
+      "code": "C124379",
+      "unit": "210S-1*5P L=11.6MMGold-plated black.1"
+    },
+    {
+      "ref": "J750",
+      "pin": "5",
+      "net": "NRST",
+      "code": "C124379",
+      "unit": "210S-1*5P L=11.6MMGold-plated black.1"
+    },
+    {
+      "ref": "J751",
+      "pin": "3",
+      "net": "GND",
+      "code": "C49257",
+      "unit": "Header-Male-2.54_1x3.1"
+    },
+    {
+      "ref": "J751",
+      "pin": "1",
+      "net": "UART_TX_HDR",
+      "code": "C49257",
+      "unit": "Header-Male-2.54_1x3.1"
+    },
+    {
+      "ref": "J751",
+      "pin": "2",
+      "net": "UART_RX_HDR",
+      "code": "C49257",
+      "unit": "Header-Male-2.54_1x3.1"
+    },
+    {
+      "ref": "R750",
+      "pin": "2",
+      "net": "UART_TX_HDR",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R750",
+      "pin": "1",
+      "net": "USART2_TX",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R751",
+      "pin": "2",
+      "net": "USART2_RX",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R751",
+      "pin": "1",
+      "net": "UART_RX_HDR",
+      "code": "C21190",
+      "unit": "0603WAF1001T5E.1"
+    },
+    {
+      "ref": "R752",
+      "pin": "2",
+      "net": "USART2_RX",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    },
+    {
+      "ref": "R752",
+      "pin": "1",
+      "net": "VCC3V3",
+      "code": "C25804",
+      "unit": "0603WAF1002T5E.1"
+    }
+  ],
+  "powerNets": [
+    "VBUS",
+    "VCC12",
+    "VCC5",
+    "VCC3V3"
+  ],
+  "groundNets": [
+    "GND",
+    "SENSE_PGND"
+  ],
+  "netTies": [
+    {
+      "ref": "R100",
+      "pins": {
+        "1": "SENSE_PGND",
+        "2": "GND"
+      }
+    }
+  ]
+}

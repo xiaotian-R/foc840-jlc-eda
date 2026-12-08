@@ -1,0 +1,12 @@
+# Local runs of the reproducibility recipe
+/work/
+/reproduce/work/
+__pycache__/
+*.py[cod]
+
+# Desktop and editor state
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

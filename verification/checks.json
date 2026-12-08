@@ -1,0 +1,90 @@
+{
+  "tools": {
+    "eda": "嘉立创EDA专业版",
+    "version": "4.1.126",
+    "mode": "后台 CLI/API"
+  },
+  "testedArchiveSHA256": "16d976c11e3ad0ad4d2c2f6fb18c2c45a0b62e0f02f080ff41d4314a8a79860c",
+  "hardwareFiles": {
+    "FOC840.eprj3": "6208add58d38e22b3578e487ef5ea26b7482986b6a50f23286a054c1cf6c1253",
+    "pcb/PCB1.epcb2": "99a14067462a28cfc9f0ff59a5f963504896e97e383977be589ba01b4a3b8994",
+    "sch/Schematic1/P1.esch2": "1a73d1e1f989e45ff51dbaeefba47449c1f5aa06125f42d14efdf15679adf48b",
+    "sch/Schematic1/P10.esch2": "b8d771b104bca71a9a060bdc96aaf09805e0e594ff0c57bff64eb19ad3f735ba",
+    "sch/Schematic1/P11.esch2": "6f650a348bd9b4b057b65f2c9564f564d592bbb21af9b7dab2fb64873db74ca0",
+    "sch/Schematic1/P12.esch2": "34f43fff4e655602a8630eae6633d8b947b5dad46193849e34f45a1899cbca1c",
+    "sch/Schematic1/P13.esch2": "96ed1c27da04f9f71d4553068d07f5a2383303b96f2d52abf54a968328600de2",
+    "sch/Schematic1/P14.esch2": "99eb65d1ddb4b1f43ee76309c9cbf72d70f10b9f43c0ce703495a391511a7cd6",
+    "sch/Schematic1/P15.esch2": "013c2d828dff7d0fc08a7f12fc92df026d729f90b7f7f6c94eb424d92dc67fe3",
+    "sch/Schematic1/P16.esch2": "7809b3636ab191a552293f3a61c6d03b4435ee8ab3911ceab6a32770725a687b",
+    "sch/Schematic1/P17.esch2": "09a31513eab3f40f8a75910fe9abfd8be6ee3e1ec1d39b33c7bd7f3e47ff37f9",
+    "sch/Schematic1/P18.esch2": "d653c2db8edf6a2927e272098171f77e99bb6d733cf49e47563b024da879867a",
+    "sch/Schematic1/P19.esch2": "b54ff37d059cb8d95634b017c7d928c4efcf63c09c66b8f90f91be39a7ce5c3d",
+    "sch/Schematic1/P2.esch2": "9d53c1b9fb43e571e92141b5f8cb0ef3aab73c72870a7fd520ec10a6639a1a9e",
+    "sch/Schematic1/P20.esch2": "f6ad62c66dd728cb7682c34c00b2a37004a8eef93558001ddb5f67a6fd57ab06",
+    "sch/Schematic1/P21.esch2": "9e69d4f39f51d746765895a1007ad596a23e2bff1c36f3db6343fd13f884bdb7",
+    "sch/Schematic1/P3.esch2": "aae2e54551b5295b3c109402223c2bb4518e5f24b07b6a34900d7983f280e113",
+    "sch/Schematic1/P4.esch2": "5811b1cbb3894331e5dd67273be0ff97f120d29d6153d3a57288cec15f3d78a8",
+    "sch/Schematic1/P5.esch2": "c47b358fe920d945ff2b9abfec2429f596f34652bc526810b7b7a78ff3c4bad6",
+    "sch/Schematic1/P6.esch2": "00685a51c726b7ca2895323533fe4f463fb9cd8ca39833af7be2e66bdc949c8c",
+    "sch/Schematic1/P7.esch2": "3cf737742f1c975007e2e6f25708bd37c5dbff841a99a0ce7e218ab1cfd24c84",
+    "sch/Schematic1/P8.esch2": "e2b39aa8016bfc1718c975fb563ab613bcede85bc240c931f2c1f111b584b0fa",
+    "sch/Schematic1/P9.esch2": "b08ffc0de97d06dd3999596e3ce68f2f9cb070da973bb5ac1f25092b14000818",
+    "sch/Schematic1/Schematic1.ecfg": "8b696bc32e872bbc3b0cc172f6794f6bc91c2e75b2b1384a9678d14a19518f0c"
+  },
+  "frozenPinsSHA256": "a548be95a5c51ad6ee8b7238ed1b718ffb3ce2409c6eea58161d5735570c1065",
+  "schematic": {
+    "pages": 21,
+    "parts": 233,
+    "placedUnits": 240,
+    "physicalPins": 711,
+    "namedNets": 111,
+    "explicitNC": 25,
+    "nativeDrcPassed": true,
+    "drcIssueCount": 0,
+    "beforeAfterPinMembershipEqual": true,
+    "pinsEqualAfterArchiveReopen": true,
+    "ordinaryCrossPageNets": 55,
+    "visibleCrossPageEntries": 117,
+    "powerAndGroundMarkers": 203,
+    "nativeWireSegments": 1339,
+    "physicalWireIslands": 370,
+    "groundTie": {
+      "ref": "R100",
+      "pin1": "SENSE_PGND",
+      "pin2": "GND",
+      "disjointSymbolAndWireIslands": true,
+      "mixedGroundIslands": []
+    },
+    "reviewedNativeENETsha256": "e0346b5ac573ccf10ae30f17322abec346a3354649d3b32ebf29e71b34971877"
+  },
+  "schematicRendering": {
+    "pdfSHA256": "a53c7511b3f6df4a27f037c923d27662b86254f80af4b0442f6d24f3e42c0648",
+    "physicalPdfPageCount": 21,
+    "checkedTextItems": 899,
+    "issues": 0,
+    "localMetadataInkComparisons": 50,
+    "comparedRasterScales": [
+      1,
+      4,
+      16
+    ],
+    "inkDifferences": 0
+  },
+  "pcb": {
+    "fileSHA256": "99a14067462a28cfc9f0ff59a5f963504896e97e383977be589ba01b4a3b8994",
+    "nativeDrcPassed": true,
+    "nativeDrcViolations": 0,
+    "ratlines": 0,
+    "ratlineListComplete": true,
+    "footprints": 233,
+    "allFootprintsOnTop": true,
+    "editablePours": 49
+  },
+  "closure": {
+    "archiveMembers": 24,
+    "crc": "OK",
+    "reopenedPages": 21,
+    "boardCount": 1,
+    "sameNativeFilesAsArchive": true
+  }
+}

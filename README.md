@@ -6,7 +6,7 @@
 |---|---|
 | 打开这块板，查看或修改设计 | [下载可编辑工程 ZIP](releases/v0.1.0/FOC840-EDA-v0.1.0.zip)，完整解压，在嘉立创 EDA 专业版打开 `FOC840/FOC840.eprj3`。已克隆仓库的读者可直接使用[原生工程](hardware/FOC840/)。 |
 | 在新 PC 上从空工程独立设计 | [下载复现输入包](releases/v0.1.0/FOC840-reproduction-input-v0.1.0.zip)，解压到本仓库之外的空目录。在该目录新建会话，粘贴[复现 README](reproduce/README.md) 中的“首条任务消息”。输入包含需求、设计规范、后台 CLI 工具与验收方法。 |
-| 在线审图 | 阅读 [21 页原理图 PDF](docs/schematic/FOC840.pdf)、[图页与跨页信号索引](docs/schematic/README.md)或 [PCB 顶视图](docs/pcb/top.png)。 |
+| 在线审图 | 阅读 [21 页原理图 PDF](docs/schematic/FOC840.pdf)、[图页与跨页信号索引](docs/schematic/README.md)，或查看 [PCB 工程布局与 3D 装配预览](docs/pcb/README.md)。 |
 
 ## P18 · 主控、同步采样与供电
 
@@ -39,7 +39,11 @@ flowchart LR
     Analog --> Window["过流窗口比较"] --> Fault["故障汇总及 ARM 锁存"] --> Permit
 ```
 
-[![PCB 顶面预览](docs/pcb/top.png)](docs/pcb/README.md)
+| PCB 工程布局 | 3D 装配预览 |
+|:---:|:---:|
+| [![PCB 编辑器顶视图，可见 VBUS 铜区和 U、V、W 三相桥臂的走线](docs/pcb/layout.png)](docs/pcb/layout.png) | [![PCB 顶面 3D 渲染，上沿为母线电容，右侧为电机与制动接线端子](docs/pcb/assembly-3d.png)](docs/pcb/assembly-3d.png) |
+
+点击可查看原图。左图中标有 `SW_U`、`SW_V`、`SW_W` 的三组半桥，对应右图上方一排母线电容下方的六颗功率管。
 
 [电路设计与接口](docs/design/README.md) · [板级计算](docs/design/calculations.md) · [PCB 视图与层叠](docs/pcb/README.md)
 

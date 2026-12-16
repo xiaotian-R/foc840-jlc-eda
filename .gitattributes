@@ -10,6 +10,7 @@
 *.zip binary
 *.png binary
 *.pdf binary
+*.mp4 binary
 # These trees must match the released ZIPs byte for byte on every platform.
 hardware/** -text
 reproduce/** -text

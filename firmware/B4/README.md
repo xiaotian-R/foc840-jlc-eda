@@ -7,6 +7,12 @@
 >
 > B4 满足启动条件后会自动使能、对齐并设置正向一机械圈的目标。即使没有打开网页或发送指令，电机也可能转动。见 [启动状态机](USER/src/foc_app.c#L1272-L1447) 与 [默认位置目标](USER/src/foc_app.c#L87-L98)。
 
+## 演示视频
+
+https://github.com/user-attachments/assets/be204267-ed15-42f0-83d7-9360641a973d
+
+[下载 B4 原版演示视频](../../docs/software/PMSM_FOC_demo_10mb.mp4?raw=true) · [查看上游演示页](https://github.com/NSING-Community/n32h473_pmsm_foc/tree/5237df994b77e05872079746cbf454cf409e04bc#演示视频)
+
 ## 追踪一次位置指令
 
 以轮盘设定目标位置为例，沿着源码可以看到指令如何变成三相 PWM，再由编码器回传实际位置。

@@ -10,6 +10,14 @@
 > [!IMPORTANT]
 > **先确认板卡版本。** 最新硬件为 FOC840 v0.1.0，软件示例对应 [B4 配套板](firmware/B4/hardware/FOC_N32H473_PCB_B4.zip)。两版主控都是 N32H473CEU7，时钟、采样、编码器和故障引脚不同。**B4 固件不可直接烧录到 FOC840。** B4 启动条件满足后会自动对齐并设置正向一机械圈的目标。[对照两版接线与配置](docs/software/boards.md)
 
+## 演示视频
+
+这段 1 分 10 秒的[原项目演示](https://github.com/NSING-Community/n32h473_pmsm_foc/tree/5237df994b77e05872079746cbf454cf409e04bc#演示视频)使用 **B4 驱动板**。FOC840 v0.1.0 的带机验证仍待完成。
+
+https://github.com/user-attachments/assets/be204267-ed15-42f0-83d7-9360641a973d
+
+[下载原版 MP4](docs/software/PMSM_FOC_demo_10mb.mp4?raw=true) · [查看 B4 固件与配套硬件](firmware/B4/README.md)
+
 ## AI + 嘉立创EDA · 从需求到 PCB
 
 给定 840 电机参数、四个指定料号和 Hall／编码器针序后，Codex 完成电路计算、其余器件选型与逐脚连接表，再通过 PowerShell 调用嘉立创 EDA 专业版的后台 CLI/API，从空工程绘制原理图并完成布局、布线和铺铜。

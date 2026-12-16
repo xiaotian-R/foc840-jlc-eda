@@ -13,3 +13,9 @@ FOC840 的硬件设计、原生图页预览、计算说明、复现输入及本�
 [firmware/B4](firmware/B4/) 引入 [NSING-Community/n32h473_pmsm_foc 固定版本](https://github.com/NSING-Community/n32h473_pmsm_foc/tree/b4c91d7c452d364de68772ace6b8b91ad5e5fe4d) 的项目文件、应用代码、Web 控制台和配套资料。上游自有代码和文档沿用 [BSD 3-Clause 全文](firmware/B4/LICENSE)，版权归 Nsing Technologies Inc.。本目录的 README 是合并版说明。首页[控制台截图](docs/software/console.png)由该版本 Web 页面在未连接设备的状态下渲染。
 
 B4 的 EDA 归档、PDF、参数图和第三方器件资源保留原有归属。原厂 SDK、CMSIS、SVD 和烧录算法各有其许可声明，仓库通过[准备脚本](tools/prepare_b4.py)从上游获取至本机。公开再分发前请核对相应文件的条款。上游贡献者与厂商名称用于标注来源。
+
+## B4 演示视频
+
+[PMSM_FOC_demo_10mb.mp4](docs/software/PMSM_FOC_demo_10mb.mp4) 来自 [NSING-Community 原项目的演示视频章节](https://github.com/NSING-Community/n32h473_pmsm_foc/tree/5237df994b77e05872079746cbf454cf409e04bc#演示视频)。仓库保留 [GitHub 原附件](https://github.com/user-attachments/assets/be204267-ed15-42f0-83d7-9360641a973d) 的逐字节副本，未剪辑或转码。视频权利归原权利人所有。
+
+SHA-256 `af0916486a9be36f67ec05344fd3138004fbaaa04c5932e15ad9e430c3b6a4b9`

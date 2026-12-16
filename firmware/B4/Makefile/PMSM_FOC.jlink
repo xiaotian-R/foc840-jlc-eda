@@ -1,0 +1,5 @@
+r
+loadfile build/PMSM_FOC.hex
+r
+g
+qc

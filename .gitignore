@@ -6,6 +6,13 @@ __pycache__/
 
 # Desktop and editor state
 .vscode/
+!/firmware/B4/.vscode/
+# Dependencies retrieved from the original B4 project for local builds
+/firmware/B4/Driver/
+/firmware/B4/Makefile/N32H473.svd
+/firmware/B4/Makefile/flash_op/
+/firmware/B4/Makefile/build*/
+.mcp.json
 .idea/
 .DS_Store
 Thumbs.db

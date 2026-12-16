@@ -13,3 +13,6 @@
 # These trees must match the released ZIPs byte for byte on every platform.
 hardware/** -text
 reproduce/** -text
+# Keep the upstream firmware snapshot byte-identical on Windows and Linux.
+firmware/B4/** -text
+*.ntfx binary

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "project": {
+    "id": "pmsm_foc-20261214T142837Z-95b1aab6d63bd89c",
+    "name": "PMSM_FOC"
+  },
+  "n32": {
+    "chip": "H47x",
+    "series": "H47x",
+    "cubeSeries": "H47x"
+  },
+  "studio": {
+    "version": "v1.0.7.5",
+    "cubeVersion": "1.0.1.8",
+    "os": "windows",
+    "arch": "amd64",
+    "createdAt": "2026-12-14T14:28:37Z"
+  },
+  "developmentEnvironment": "vscode_gcc",
+  "mcpConfig": ".mcp.json"
+}

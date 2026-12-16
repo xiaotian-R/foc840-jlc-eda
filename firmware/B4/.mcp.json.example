@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "n32cube": {
+      "headers": {
+        "Authorization": "Bearer <replace-with-token-generated-by-N32Studio>"
+      },
+      "type": "http",
+      "url": "http://127.0.0.1:39188/mcp"
+    }
+  }
+}

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PMSM 三环 FOC 串口控制台</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="unsupportedBanner" class="banner hidden">
+    当前浏览器不支持 Web Serial，请使用桌面版 Chrome / Edge，并通过 <code>http://localhost</code> 打开本页面。
+  </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">FOC</div>
+      <div>
+        <h1>PMSM 三环 FOC 控制台</h1>
+        <p>串口遥测 · 实时转向角度 · 轮盘位置控制</p>
+      </div>
+    </div>
+    <div class="conn">
+      <label class="baud">波特率
+        <select id="baudSelect">
+          <option value="115200" selected>115200</option>
+          <option value="230400">230400</option>
+          <option value="921600">921600</option>
+        </select>
+      </label>
+      <button id="connectBtn" class="btn primary">连接串口</button>
+      <div id="connState" class="pill offline"><span class="dot"></span><span id="connStateText">未连接</span></div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="card dial-card">
+      <div class="card-head">
+        <h2>转向角度 / 轮盘</h2>
+        <span id="dragHint" class="hint">按住轮盘拖动，顺时针为正；滚轮可微调</span>
+      </div>
+
+      <div class="dial-wrap">
+        <canvas id="dialCanvas"></canvas>
+        <div class="dial-center-readout">
+          <div id="angleBig">0.00°</div>
+          <div id="angleSub" class="sub">机械角度</div>
+        </div>
+      </div>
+
+      <div class="dial-legend">
+        <span><i class="swatch current"></i>实际角度</span>
+        <span><i class="swatch target"></i>目标角度</span>
+        <span id="turnsInfo" class="hint"></span>
+      </div>
+
+      <div class="controls">
+        <div class="ctrl-row">
+          <button class="btn step" data-step="-90">-90°</button>
+          <button class="btn step" data-step="-10">-10°</button>
+          <button class="btn step" data-step="10">+10°</button>
+          <button class="btn step" data-step="90">+90°</button>
+          <button class="btn" id="holdBtn">保持当前位置</button>
+          <button class="btn" id="homeBtn">回到零点</button>
+        </div>
+        <div class="ctrl-row">
+          <label class="field">目标角度 (°)
+            <input id="targetInput" type="number" min="0" max="360" step="0.09" value="0">
+          </label>
+          <button class="btn primary" id="setTargetBtn">设定目标</button>
+          <span id="cmdStatus" class="hint cmd-status"></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="right-col">
+      <section class="card telemetry-card">
+        <div class="card-head">
+          <h2>实时遥测</h2>
+          <span id="telemetryAge" class="hint">等待数据</span>
+        </div>
+        <div class="stat-grid">
+          <div class="stat"><span class="label">机械角度</span><span id="valAngle" class="value accent">--</span></div>
+          <div class="stat"><span class="label">累计角度</span><span id="valCumAngle" class="value">--</span></div>
+          <div class="stat"><span class="label">目标角度</span><span id="valTargetAngle" class="value cyan">--</span></div>
+          <div class="stat"><span class="label">电角度</span><span id="valElecAngle" class="value">--</span></div>
+          <div class="stat"><span class="label">位置计数</span><span id="valPosCounts" class="value">--</span></div>
+          <div class="stat"><span class="label">目标计数</span><span id="valTargetCounts" class="value cyan">--</span></div>
+          <div class="stat"><span class="label">位置误差</span><span id="valPosErr" class="value">--</span></div>
+          <div class="stat"><span class="label">转速</span><span id="valSpeed" class="value">--</span></div>
+          <div class="stat"><span class="label">Iq 电流</span><span id="valIq" class="value">--</span></div>
+          <div class="stat"><span class="label">Id 电流</span><span id="valId" class="value">--</span></div>
+          <div class="stat"><span class="label">母线电压</span><span id="valVbus" class="value">--</span></div>
+          <div class="stat"><span class="label">状态 / 故障</span><span id="valState" class="value">--</span></div>
+        </div>
+      </section>
+
+      <section class="card chart-card">
+        <div class="card-head">
+          <h2>位置跟踪</h2>
+          <span class="hint">最近 15 秒 · counts（橙：实际，青：目标）</span>
+        </div>
+        <div class="chart-wrap"><canvas id="chartCanvas"></canvas></div>
+      </section>
+
+      <section class="card log-card">
+        <div class="card-head">
+          <h2>通信日志</h2>
+          <span id="rxStats" class="hint">RX 0 帧</span>
+        </div>
+        <div id="logBox" class="log-box"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
